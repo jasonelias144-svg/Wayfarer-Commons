@@ -14,16 +14,20 @@
 
 1. Remove `wayfarer/` from Open Worlds, with a pointer here, once this
    repository's `main` has it (a pull request in Open Worlds).
-2. Decide where the run records live (open question below).
-3. Glion keeps its copy of the N3 runner: its own Cycle 8 checks use it.
+2. Glion keeps its copy of the N3 runner: its own Cycle 8 checks use it.
 
 ## Open questions
 
-- For Jason: this repository is public, and the run records are private. Where
-  should they live? (See README.md, "The run records".)
+- None.
 
 ## Log
 
+- 2026-12-20 UTC · Claude (AI): Jason decided that the run records live in the
+  project Drive. Copied all of them to `Wayfarer-Commons/Private-Records/`
+  there: the Commons editions, their software and inputs (open-worlds-private
+  at bdcf44f), the Archipelago packets and snapshots, and the family edition.
+  Checked: every copy matches its source by size, and by SHA-256 before upload.
+  README, "The run records", says where they are.
 - 2026-12-20 UTC · Claude (AI): Jason asked for a Wayfarer Commons repository,
   separate from Open Worlds, holding the Commons runs and the Island
   Archipelago code. Copied the code from Open Worlds and Glion with its
