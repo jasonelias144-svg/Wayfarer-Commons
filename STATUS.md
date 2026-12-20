@@ -22,6 +22,12 @@
 
 ## Log
 
+- 2026-12-20 UTC · Claude (AI): Jason decided that Silver Tide Cove is
+  public, recorded as Wayfarer's first official residence for a person who is
+  not a project collaborator. Added its family edition (eight files, from the
+  project Drive, unchanged) under `residences/silver-tide-cove/`, with a README
+  and provenance. Read every file for personal details first; the founder's own
+  notes for the visit stay private.
 - 2026-12-20 UTC · Claude (AI): Jason decided that the run records live in the
   project Drive. Copied all of them to `Wayfarer-Commons/Private-Records/`
   there: the Commons editions, their software and inputs (open-worlds-private
