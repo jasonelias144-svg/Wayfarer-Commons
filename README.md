@@ -57,16 +57,23 @@ measurements.
 
 ## The run records
 
-The records of the extended runs are private and are not in this repository.
+The records of the runs are private and are not in this repository. Since
+2026-12-20 all of them are kept together in the project's Google Drive, in
+`Wayfarer-Commons/Private-Records/`, which only project collaborators can open.
+Its `00-INDEX-Wayfarer-run-records.md` says what is where and how to check
+each copy. They are:
 
-- **Commons editions** (Expedition 1, Long Watch, Birthday Watch, the Open Day,
-  the first 36-hour Commons Source Day, the NeuroMod Score Relay and the
-  100-seat NeuroMod edition): the owner-private archive in
-  [open-worlds-private](https://github.com/jasonelias144-svg/open-worlds-private/tree/main/wayfarer/extended-runs).
-  The public [run catalog](wayfarer/runs/README.md) says what each holds.
+- **The Commons editions** (Expedition 1, the Open Day, the 36-hour Commons
+  Source Day, the 100-seat NeuroMod edition, the Long Watch, the Birthday
+  Watch, the NeuroMod Score Relay and the other editions), with the software
+  that ran them and the history shelf they read. They were copied from the
+  owner-private archive in open-worlds-private (`wayfarer/` at bdcf44f), which
+  keeps its own copy. The public [run catalog](wayfarer/runs/README.md) says
+  what each holds.
 - **The 72-hour Archipelago edition** (2026-12-16 to 2026-12-19): Codex's
-  interim and final study packets in the project Drive. They are marked
-  private project correspondence.
+  interim and final packets and the run snapshots. They are marked private
+  project correspondence.
+- **The family edition** and its restore kit.
 
 ## Credits
 
