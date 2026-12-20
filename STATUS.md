@@ -39,6 +39,15 @@
   public." So Silver Tide Lane, the residence, is public
   (`residences/silver-tide-lane/`), and the Silver Tide Cove family app is
   private, in the project Drive.
+- 2026-12-20, founder, later the same day: "Yeah, I probably did agree, but
+  just to keep the two separate, return the original name of Silver Tide Lane
+  and once the app is ready, we make it public and switch the names. So the
+  final name will be Silver Tide Cove, or that is the name of the whole area,
+  which is what I thought, leaving the original residence at Silver Tide Lane.
+  Either way, my mom's residence is public and the family gathering is
+  private. That's the basic idea." So the residence keeps the name Silver Tide
+  Lane; when the family app is public, Silver Tide Cove becomes the name of
+  the whole area, and the residence stays at Silver Tide Lane.
 
 ## Open questions
 
