@@ -1,5 +1,5 @@
 {
- "note": "Files copied unchanged from their source repositories. tools/check_provenance.py checks each against its digest.",
+ "note": "Files copied unchanged from their sources: repositories at a named commit, or the project Drive by file ID. tools/check_provenance.py checks each against its digest.",
  "files": [
   {
    "path": "docs/Wayfarer-Commons-Integration-Protocol-v1.0.md",
@@ -889,6 +889,62 @@
    "source_commit": "08fdf670322f3ca29e030980e7cb10fce71855fc",
    "source_path": "wayfarer/verify_archive.py",
    "sha256": "0b4437c401e83e1fb235021a959035b0e2e79be366f5b1832bedf3ac73018285"
+  },
+  {
+   "path": "residences/silver-tide-cove/01-musical-invitation.mp4",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/01 - Silver Tide Cove - A musical invitation.mp4",
+   "source_file_id": "1j4-xKYkzEFOEHHjmQwVa4r6-3aiO_wWg",
+   "sha256": "1282cdf8fdd5379d1e64ac334c49329b03acea197520d9721f897c3def210874"
+  },
+  {
+   "path": "residences/silver-tide-cove/02-is-it-spring-again.mp3",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/02 - Is It Spring Again.mp3",
+   "source_file_id": "19679VD1BxDiYWKiTITui0-0yHZY3vOE2",
+   "sha256": "3df3b28e899ea7a2a3fb57fabd0933cdb417b72e7057aaa8a32669126546367a"
+  },
+  {
+   "path": "residences/silver-tide-cove/03-room-for-one-more.mp3",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/03 - Room for One More.mp3",
+   "source_file_id": "1zClB_QA-HS9QvQXK7fl44t-Nza0wP9L5",
+   "sha256": "6cf0f0f99fba3b4cca3447cc2e192b3db34a84dd58c84e2b8a369cb86fa50938"
+  },
+  {
+   "path": "residences/silver-tide-cove/04-wayfarer-offline.zip",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/04 - Wayfarer - Play offline on a computer.zip",
+   "source_file_id": "1ZoUF0fbjwbo7_gV3-39RPU9qShLZnWgm",
+   "sha256": "e7a26e4aebf37c62aa2dcb938606f3c9f583347a24c3e47b2a544e608aa26bf4"
+  },
+  {
+   "path": "residences/silver-tide-cove/05-a-musical-walk-for-two.epub",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/05 - Silver Tide Cove - A musical walk for two.epub",
+   "source_file_id": "1ObN5LgZy8qVJhAkCrs7dD7nRIktTR9-I",
+   "sha256": "2f854ceaec44b990aea0c1222cd7038e8e66db3b2353c21ae0adfa288ff3b2bc"
+  },
+  {
+   "path": "residences/silver-tide-cove/06-three-breaths.mp3",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/06 - Three Breaths.mp3",
+   "source_file_id": "1SXo_BYXE709e1HxAhq2kYods37lLymy6",
+   "sha256": "4cf105647ea51bf39e4bc27b47b8f3afbd15c142cda6576d4c0bd34d913b596b"
+  },
+  {
+   "path": "residences/silver-tide-cove/07-invitation.pdf",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/07 - An invitation to Silver Tide Cove.pdf",
+   "source_file_id": "1s4QFo4Wq6VMK2AWQIB6USwe8bemkrYCu",
+   "sha256": "53888839848956ad7461467631ff9e383b8d42bd15001c2487c9ab6673e81b50"
+  },
+  {
+   "path": "residences/silver-tide-cove/08-the-long-table.mp3",
+   "source": "project Google Drive (Main-Project-Drive)",
+   "source_path": "Wayfarer - Family visit/Silver Tide Cove - music and app/08 - The Long Table.mp3",
+   "source_file_id": "1y7HoCgceZ2zi3TsZgkJWhvn0ZK2dgqG7",
+   "sha256": "d788a28ba0c8d705d719887bf942709fac90ddfba03e4cce8059cfacdc84d32d"
   }
  ]
 }
