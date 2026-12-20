@@ -1,0 +1,380 @@
+{
+  "format": 1,
+  "edition": "neuromod-admin-100-01",
+  "release_sha256": "21d5b4cc0a3d7dcd1ae768ba52efd681bf266249b95c41afafd5e74a3e77b059",
+  "sources": [
+    {
+      "path": "editions/neuromod-admin-100-01/checks.py",
+      "source": "checks.py",
+      "sha256": "d0e1d56367bfc6bad50b11d5d1293594ecba7d3168cf94b1c17cf3d2150e3e4d",
+      "source_sha256": "d0e1d56367bfc6bad50b11d5d1293594ecba7d3168cf94b1c17cf3d2150e3e4d",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/composition_check.py",
+      "source": "composition_check.py",
+      "sha256": "fbb4b9fb2b43533f8761296b9d97d609bb9b3716984ad449f3a393a5c9025d26",
+      "source_sha256": "fbb4b9fb2b43533f8761296b9d97d609bb9b3716984ad449f3a393a5c9025d26",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/control.py",
+      "source": "control.py",
+      "sha256": "b76fe1f8a44ede2a5c91d28d8aec231d82735af8fb1911959cfdfecd7e93f339",
+      "source_sha256": "b76fe1f8a44ede2a5c91d28d8aec231d82735af8fb1911959cfdfecd7e93f339",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/course_check.py",
+      "source": "course_check.py",
+      "sha256": "40b5a07c052a2bbc32199836b69645907e59a0b18571baad7e015576a264fab2",
+      "source_sha256": "40b5a07c052a2bbc32199836b69645907e59a0b18571baad7e015576a264fab2",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/course_feed.py",
+      "source": "course_feed.py",
+      "sha256": "0d41d66396240445ebb1e2f896d51d4c6720ed6a7e6a4dfe037f4aebb029608f",
+      "source_sha256": "0d41d66396240445ebb1e2f896d51d4c6720ed6a7e6a4dfe037f4aebb029608f",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/development.py",
+      "source": "development.py",
+      "sha256": "1dba198740a55056445cf4e0dc583d569ec62b7e4458e095dad52e392b2363a5",
+      "source_sha256": "1dba198740a55056445cf4e0dc583d569ec62b7e4458e095dad52e392b2363a5",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/development_check.py",
+      "source": "development_check.py",
+      "sha256": "fc35aa83a25c734a56f78f01d116198107a2bd39c0a260e9edd484d1ad412ac6",
+      "source_sha256": "fc35aa83a25c734a56f78f01d116198107a2bd39c0a260e9edd484d1ad412ac6",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/developmental_receipts.py",
+      "source": "developmental_receipts.py",
+      "sha256": "8c83e9529c86506072c28b5471921cef463259dc27b2910f1d6cac20058eab50",
+      "source_sha256": "8c83e9529c86506072c28b5471921cef463259dc27b2910f1d6cac20058eab50",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/ear_patch.py",
+      "source": "ear_patch.py",
+      "sha256": "37436e30e610bd8f8cca51dfb107b05632b218294bb438cc1105d3e03434e772",
+      "source_sha256": "37436e30e610bd8f8cca51dfb107b05632b218294bb438cc1105d3e03434e772",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/edition_clock.py",
+      "source": "edition_clock.py",
+      "sha256": "74ffbb1e5857446bcacfe3175ee3b045a9c1c1e41ae96f69f5d8d0744c191391",
+      "source_sha256": "74ffbb1e5857446bcacfe3175ee3b045a9c1c1e41ae96f69f5d8d0744c191391",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/edition_lessons.py",
+      "source": "edition_lessons.py",
+      "sha256": "a546dfd9e2e33bb113f361bfd76ac3e6f7c9a68e80f7a7021be0cfdfbd34fe51",
+      "source_sha256": "a546dfd9e2e33bb113f361bfd76ac3e6f7c9a68e80f7a7021be0cfdfbd34fe51",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/edition_studios.py",
+      "source": "edition_studios.py",
+      "sha256": "d5ca9049980c6c3fbc53c8e97a9f8e3cd68440593378095b914e53a88a0ddf27",
+      "source_sha256": "d5ca9049980c6c3fbc53c8e97a9f8e3cd68440593378095b914e53a88a0ddf27",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/executive_mcp.py",
+      "source": "executive_mcp.py",
+      "sha256": "a25860b9a88ab9660a18f73d29271f068b88c2bf49c9a1925e39241b725b3a33",
+      "source_sha256": "a25860b9a88ab9660a18f73d29271f068b88c2bf49c9a1925e39241b725b3a33",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/hermes_session.py",
+      "source": "hermes_session.py",
+      "sha256": "a3e4cad9b836c3107dd17cd510b41f88fec2f50ac0039f474a24395109271226",
+      "source_sha256": "a3e4cad9b836c3107dd17cd510b41f88fec2f50ac0039f474a24395109271226",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/language_check.py",
+      "source": "language_check.py",
+      "sha256": "f301c7ae6b366c19e751e6d9ae783d575625329e18608daa1d39ec9c5cc47aa4",
+      "source_sha256": "f301c7ae6b366c19e751e6d9ae783d575625329e18608daa1d39ec9c5cc47aa4",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/models.py",
+      "source": "models.py",
+      "sha256": "4520f041f612e39e9de7b1568e65efacc3d497f66a8cea0c299a94e3b2ff13f0",
+      "source_sha256": "4520f041f612e39e9de7b1568e65efacc3d497f66a8cea0c299a94e3b2ff13f0",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/pilotcheck.py",
+      "source": "pilotcheck.py",
+      "sha256": "c049dbd80474eb6904c2f2b3572d831d16e0775f7211b411d4e54a04bb2f7381",
+      "source_sha256": "c049dbd80474eb6904c2f2b3572d831d16e0775f7211b411d4e54a04bb2f7381",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/qwen_guest.py",
+      "source": "qwen_guest.py",
+      "sha256": "1db367a31f274631687d4e007078a73a070539f00097b1de76e8e5c118ecc11a",
+      "source_sha256": "1db367a31f274631687d4e007078a73a070539f00097b1de76e8e5c118ecc11a",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/residents.py",
+      "source": "residents.py",
+      "sha256": "60789eed046f07ae13f03db5ffceb8aa71591fd71d8a9e6761bcf12bf52618ba",
+      "source_sha256": "60789eed046f07ae13f03db5ffceb8aa71591fd71d8a9e6761bcf12bf52618ba",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/run.py",
+      "source": "run.py",
+      "sha256": "218ece65f29d3e06c929093700e1900c51b8dc27cfa9bd22642b6dc9d0950d52",
+      "source_sha256": "218ece65f29d3e06c929093700e1900c51b8dc27cfa9bd22642b6dc9d0950d52",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/settings.py",
+      "source": "settings.py",
+      "sha256": "62afccfbe4898574c01692f179812436684e58b1e0347164e09955557f247850",
+      "source_sha256": "62afccfbe4898574c01692f179812436684e58b1e0347164e09955557f247850",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/study_check.py",
+      "source": "study_check.py",
+      "sha256": "5a9dced668d2ec57a6c95874407919dd803481c33e7bae24f5711d46afec43bf",
+      "source_sha256": "5a9dced668d2ec57a6c95874407919dd803481c33e7bae24f5711d46afec43bf",
+      "kind": "original"
+    },
+    {
+      "path": "editions/neuromod-admin-100-01/world.py",
+      "source": "world.py",
+      "sha256": "ad27701f1cad790d59b6fc8d2a0270e09c08b6f3a516bad2c36f269ad7d1058f",
+      "source_sha256": "ad27701f1cad790d59b6fc8d2a0270e09c08b6f3a516bad2c36f269ad7d1058f",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/__init__.py",
+      "source": "runtime/admin_cabin/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/__main__.py",
+      "source": "runtime/admin_cabin/__main__.py",
+      "sha256": "6dac6e36436a4eea38fa7b5c0c869f0f54fdb05ef8eaf94f64a7fc1100bec007",
+      "source_sha256": "6dac6e36436a4eea38fa7b5c0c869f0f54fdb05ef8eaf94f64a7fc1100bec007",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/archive.py",
+      "source": "runtime/admin_cabin/archive.py",
+      "sha256": "a235a7986ff4fe3c993063d4df804e136968121d9fe95bbd51b53cd0fb7591a1",
+      "source_sha256": "a235a7986ff4fe3c993063d4df804e136968121d9fe95bbd51b53cd0fb7591a1",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/carillon.py",
+      "source": "runtime/admin_cabin/carillon.py",
+      "sha256": "758fadf03cb0e734d72d732a07957da7090cb816fb779ce73356d7683f558b88",
+      "source_sha256": "758fadf03cb0e734d72d732a07957da7090cb816fb779ce73356d7683f558b88",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/console.html",
+      "source": "cabin-checkout:admin_cabin/console.html",
+      "source_commit": "a768dec70a060e39aecc404eeb53e033c3301cc9",
+      "sha256": "acb5a912ab2f3e33dd525d2c70e2d9d5aa6b0c8c008dce3bf26d1171afe22101",
+      "source_sha256": "68e0f5082a7da540a76b0f0a1d58daa680c3600f63b297f483d471a613b6a4d5",
+      "kind": "adapted"
+    },
+    {
+      "path": "runtime/admin_cabin/council.py",
+      "source": "runtime/admin_cabin/council.py",
+      "sha256": "cd67e72bcccf79fbe6d6aeb159a0831479a674ca3d16bba0c400000b0bf8c7e2",
+      "source_sha256": "cd67e72bcccf79fbe6d6aeb159a0831479a674ca3d16bba0c400000b0bf8c7e2",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/hermes_turn.py",
+      "source": "runtime/admin_cabin/hermes_turn.py",
+      "sha256": "956ff9c761af9fd7774950b9469fe04f73eca4cdecd128db33e53517a047dbcd",
+      "source_sha256": "956ff9c761af9fd7774950b9469fe04f73eca4cdecd128db33e53517a047dbcd",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/noticeboard.py",
+      "source": "runtime/admin_cabin/noticeboard.py",
+      "sha256": "c7b98448ab9d6bec2f9bf4d6bf1ace8014c3a8534cbf0ce8e9ed2450f18861ff",
+      "source_sha256": "c7b98448ab9d6bec2f9bf4d6bf1ace8014c3a8534cbf0ce8e9ed2450f18861ff",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/office.py",
+      "source": "runtime/admin_cabin/office.py",
+      "sha256": "7f0fd133fb7777dc24b0b2ffa3d8452cfa11af741eb5085605184684c57d4de5",
+      "source_sha256": "d8152e8e69893be1b69aa34707b6d80a82b3c701aa3d56dcd1037c655413d704",
+      "kind": "adapted"
+    },
+    {
+      "path": "runtime/admin_cabin/radio.py",
+      "source": "runtime/admin_cabin/radio.py",
+      "sha256": "655a598c769414ec0c3547b81164ab1b5597480bee94ce49bb882e006bb5eb41",
+      "source_sha256": "655a598c769414ec0c3547b81164ab1b5597480bee94ce49bb882e006bb5eb41",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/admin_cabin/templates.py",
+      "source": "runtime/admin_cabin/templates.py",
+      "sha256": "5ebc9b12ea177d2849e04e5f4b815c8e2fd04435c4c6a4e34040d02d51dc1203",
+      "source_sha256": "0cdbf8879b65247b1f14ed512659a7c5cfdf7b25180547a38d2bc60c1cab6075",
+      "kind": "adapted"
+    },
+    {
+      "path": "runtime/commons/__init__.py",
+      "source": "runtime/commons/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/atlas.py",
+      "source": "runtime/commons/atlas.py",
+      "sha256": "e3e7ac401f3ae731c7a76d61aadab976ef555f5db1d24abffb4aaebb4f7d57e9",
+      "source_sha256": "05e54e14ff8562987613c328322717775d3fa5b4bd2ea07021c1a160c558152a",
+      "kind": "adapted"
+    },
+    {
+      "path": "runtime/commons/originals/__init__.py",
+      "source": "runtime/commons/originals/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/originals/charge.py",
+      "source": "runtime/commons/originals/charge.py",
+      "sha256": "3c9466856e5ebaca10db4062c6dc6c6a8d942742cb58928c4471d2ce355640e7",
+      "source_sha256": "3c9466856e5ebaca10db4062c6dc6c6a8d942742cb58928c4471d2ce355640e7",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/originals/garden.py",
+      "source": "runtime/commons/originals/garden.py",
+      "sha256": "64476dba8ff2c88d74da1cf8a5a6326f85074008e219b2253c7b7dc306ece135",
+      "source_sha256": "64476dba8ff2c88d74da1cf8a5a6326f85074008e219b2253c7b7dc306ece135",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/originals/optics.py",
+      "source": "runtime/commons/originals/optics.py",
+      "sha256": "696e570a074fc639847e5de59aea20d0c717b673ffee0c96a59b055297a95c0d",
+      "source_sha256": "696e570a074fc639847e5de59aea20d0c717b673ffee0c96a59b055297a95c0d",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/originals/poetry.py",
+      "source": "runtime/commons/originals/poetry.py",
+      "sha256": "8a215da4d640337f7553d87ba73ce84aaabb003aa5a8e90f9fe54606648ff507",
+      "source_sha256": "8a215da4d640337f7553d87ba73ce84aaabb003aa5a8e90f9fe54606648ff507",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/report.py",
+      "source": "runtime/commons/report.py",
+      "sha256": "882683fd8eb1c122ff41df887dcbe03f5932e8a9a50dc9b9dcabcabb61da47f1",
+      "source_sha256": "882683fd8eb1c122ff41df887dcbe03f5932e8a9a50dc9b9dcabcabb61da47f1",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/commons/rooms.py",
+      "source": "runtime/commons/rooms.py",
+      "sha256": "4a6378d782ae18e3eecf966c9d1399b4421d3cf31439c62792cd3f1aa8ebec05",
+      "source_sha256": "2ea820a7de5d9de1ae88fd7afa4f6bace829a13e2bc24f5a7f4a2eafe91acaf6",
+      "kind": "adapted"
+    },
+    {
+      "path": "runtime/folded_post/paper.py",
+      "source": "runtime/folded_post/paper.py",
+      "sha256": "c86e34b8708cc4e49927ea2645b9c1605605f071f8f9a9bcff7eb484f9805346",
+      "source_sha256": "c86e34b8708cc4e49927ea2645b9c1605605f071f8f9a9bcff7eb484f9805346",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/foley_house/film.py",
+      "source": "runtime/foley_house/film.py",
+      "sha256": "9c3a3a858a4fd1dd962ce5de1d2587aebb1189c7510624c2771f3c22f07af9bc",
+      "source_sha256": "9c3a3a858a4fd1dd962ce5de1d2587aebb1189c7510624c2771f3c22f07af9bc",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/foley_house/screen.py",
+      "source": "runtime/foley_house/screen.py",
+      "sha256": "605c91a4039b2855b87dff62330bd07a48a307897d670165adcbb60210c4cb06",
+      "source_sha256": "605c91a4039b2855b87dff62330bd07a48a307897d670165adcbb60210c4cb06",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/foley_house/screening.html",
+      "source": "cabin-checkout:foley_house/screening.html",
+      "source_commit": "a768dec70a060e39aecc404eeb53e033c3301cc9",
+      "sha256": "35b56a4ac108334af423c938866be33bd40241a984213939f9bf82c0d9471867",
+      "source_sha256": "35b56a4ac108334af423c938866be33bd40241a984213939f9bf82c0d9471867",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/foley_house/sound.py",
+      "source": "runtime/foley_house/sound.py",
+      "sha256": "9391b80741bfcc3246ddd0416d1ff2bf919bb4dc6e5756226297c7443ab7b635",
+      "source_sha256": "9391b80741bfcc3246ddd0416d1ff2bf919bb4dc6e5756226297c7443ab7b635",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/world_visits/__init__.py",
+      "source": "runtime/world_visits/__init__.py",
+      "sha256": "bdb75259e8f99b4b40df844e04af77fb712b691d9335a7ecce206ce9fc7f6cc7",
+      "source_sha256": "bdb75259e8f99b4b40df844e04af77fb712b691d9335a7ecce206ce9fc7f6cc7",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/world_visits/foley.py",
+      "source": "runtime/world_visits/foley.py",
+      "sha256": "8c8df1b855436452ed93d0b87fe1169bd0a20a162ee1ebdd837c69389ee9d1c5",
+      "source_sha256": "8c8df1b855436452ed93d0b87fe1169bd0a20a162ee1ebdd837c69389ee9d1c5",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/world_visits/replay.py",
+      "source": "runtime/world_visits/replay.py",
+      "sha256": "c47a693f3ddf402cd171ac60d3f8ba640212370e1a245f9352ada2206880b321",
+      "source_sha256": "c47a693f3ddf402cd171ac60d3f8ba640212370e1a245f9352ada2206880b321",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/world_visits/store.py",
+      "source": "runtime/world_visits/store.py",
+      "sha256": "31030acfd54774e25cb760d18132f1e0812a4740fd0578a898b5e62bd85866d4",
+      "source_sha256": "31030acfd54774e25cb760d18132f1e0812a4740fd0578a898b5e62bd85866d4",
+      "kind": "original"
+    },
+    {
+      "path": "runtime/world_visits/table.py",
+      "source": "runtime/world_visits/table.py",
+      "sha256": "c6fbd953cd03788212eafb872b63a7e04008d75ae442f6f1e32fdc6cdc90cd9c",
+      "source_sha256": "c6fbd953cd03788212eafb872b63a7e04008d75ae442f6f1e32fdc6cdc90cd9c",
+      "kind": "original"
+    }
+  ]
+}

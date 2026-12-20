@@ -1,0 +1,98 @@
+{
+  "alder": {
+    "doc": {
+      "v": "open-worlds.shell/1",
+      "kind": "manifest",
+      "node": "fa4834147f6e690c3693eff61336046403cd8ae2a14f31b3c407358569239565",
+      "name": "Alder Commons",
+      "topics": [
+        "music",
+        "gardens"
+      ],
+      "entry": null
+    },
+    "signature": "6fdf7175256352caa3462b63503c571c31180f4fb18c442bd2be37f667daf6c9fd2c0af7f7f35c6abe910305033213d98c2f521f1ef3d3c1f494c2a90124fe0a"
+  },
+  "reed": {
+    "doc": {
+      "v": "open-worlds.shell/1",
+      "kind": "manifest",
+      "node": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61",
+      "name": "Reed Observatory",
+      "topics": [
+        "music",
+        "astronomy"
+      ],
+      "entry": null
+    },
+    "signature": "c13d3e7248679d66bd6955c1926a17d604d2b34a8bcbaf2ca684a3026b4e7350bfa0c4c5e9dc9550fff52228462f9d977314a9b7cb2632a640b3404dba3ab505"
+  },
+  "offer": {
+    "doc": {
+      "v": "open-worlds.shell/1",
+      "node": "fa4834147f6e690c3693eff61336046403cd8ae2a14f31b3c407358569239565",
+      "kind": "bind",
+      "pact": {
+        "a": [
+          "fa4834147f6e690c3693eff61336046403cd8ae2a14f31b3c407358569239565",
+          "N2",
+          1
+        ],
+        "b": [
+          "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61",
+          "F4",
+          1
+        ],
+        "doors": [
+          null,
+          null
+        ],
+        "issued": 1800000000,
+        "until": 1800003600,
+        "nonce": "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+        "twist": 3,
+        "topic": "music"
+      }
+    },
+    "signature": "aff75a14c333f4d77581be5d7f776dd0f24c53f3478e7e935eeaaef2d9841c2e93ce6946c5e478b5928a536300709005b010c78fde12631424c37fc73b904709"
+  },
+  "accept": {
+    "doc": {
+      "v": "open-worlds.shell/1",
+      "node": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61",
+      "kind": "bind",
+      "pact": {
+        "a": [
+          "fa4834147f6e690c3693eff61336046403cd8ae2a14f31b3c407358569239565",
+          "N2",
+          1
+        ],
+        "b": [
+          "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61",
+          "F4",
+          1
+        ],
+        "doors": [
+          null,
+          null
+        ],
+        "issued": 1800000000,
+        "until": 1800003600,
+        "nonce": "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+        "twist": 3,
+        "topic": "music"
+      }
+    },
+    "signature": "1930357c46a86298efb50efc6e79762f79dc979907bc5224a42d3725a9349e567b4885469e80396d28cd144f687255bf4e756419d30dbde3ff621b0a41741304"
+  },
+  "release": {
+    "doc": {
+      "v": "open-worlds.shell/1",
+      "node": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61",
+      "kind": "release",
+      "face": "F4",
+      "rev": 2
+    },
+    "signature": "d821113b1193468e4dd77ae90cc9b57235c45cae6eed90eb12a8d880d69b10d433be2a2bb71fffb491c6a453c8aabed7d17f3a7b0c66dd954818a95f8301e202"
+  }
+}

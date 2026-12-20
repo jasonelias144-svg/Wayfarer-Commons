@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>The Spare Key · The Foley House</title>
+<style>
+*{box-sizing:border-box}html{background:#19231f;color:#f6ecd4;font:17px/1.55 "Source Sans 3",system-ui,sans-serif}
+body{max-width:880px;margin:auto;padding:clamp(20px,5vw,64px) clamp(14px,4vw,45px) 48px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid #849080;padding-bottom:.65rem}
+header p{margin:0}header small{color:#d1cbb3}h1{font:normal clamp(2.8rem,8vw,5.4rem)/1.05 "Instrument Serif",Georgia,serif;margin:.45em 0 .18em;letter-spacing:-.045em}p{margin:.3rem 0 1rem}
+video{display:block;width:100%;aspect-ratio:16/9;background:#101613;border:1px solid #929171}video[hidden]{display:none}
+nav{display:flex;gap:.6rem;margin:1.1rem 0 .75rem}button{appearance:none;background:transparent;border:1px solid #b9b89d;color:#f6ecd4;font:inherit;padding:.45rem 1.3rem;cursor:pointer;border-radius:.25rem}
+button[aria-pressed=true]{background:#e2bd85;border-color:#e2bd85;color:#222b23}button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #f6ca80;outline-offset:3px}
+details{margin-top:1.25rem;padding:.7rem 0;border-block:1px solid #56645b}summary{cursor:pointer;width:fit-content;padding:.15em .3em}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:2rem;margin:1.1rem 0 .4rem}.label{font-size:.85rem;color:#dbc497}
+h3{font-size:1.3rem;margin:.1rem 0 .2rem}ol{list-style:none;padding:0}li{padding:.4rem 0;border-top:1px solid #4c5b52}li span,li b,li small{display:block}li span,li small{font-size:.84rem;color:#c3c9b7}
+</style></head><body><header><p>The Foley House</p><small>Open Worlds</small></header>
+<main><h1>The Spare Key</h1><p>One silent film, scored twice. Watch both cuts with sound before you open the cue sheets.</p>
+<nav aria-label="Choose a sound cut"><button aria-pressed="true" aria-controls="cut1" data-cut="1">Cut 1</button><button aria-pressed="false" aria-controls="cut2" data-cut="2">Cut 2</button></nav>
+<video id="cut1" aria-label="Cut 1, twelve seconds" controls playsinline preload="metadata" poster="{{POSTER}}" src="{{VIDEO1}}"><track label="Sound descriptions" kind="captions" srclang="en" src="{{VTT1}}"></video>
+<video id="cut2" aria-label="Cut 2, twelve seconds" controls playsinline preload="metadata" hidden poster="{{POSTER}}" src="{{VIDEO2}}"><track label="Sound descriptions" kind="captions" srclang="en" src="{{VTT2}}"></video>
+<details><summary>Open the cue sheets</summary><section><article><span class="label">Cut 1</span>{{SHEET1}}</article><article><span class="label">Cut 2</span>{{SHEET2}}</article></section></details>
+</main><script>
+const buttons = Array.from(document.querySelectorAll('button[data-cut]'));
+buttons.forEach(button => button.addEventListener('click', () => {
+  if(button.getAttribute('aria-pressed') === 'true') return;
+  buttons.forEach(item => {
+    const chosen = item === button;
+    const video = document.getElementById(item.getAttribute('aria-controls'));
+    video.pause();
+    video.currentTime = 0;
+    video.hidden = !chosen;
+    item.setAttribute('aria-pressed', String(chosen));
+  });
+}));
+</script></body></html>
