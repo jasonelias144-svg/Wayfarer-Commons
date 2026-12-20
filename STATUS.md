@@ -110,10 +110,10 @@
 - 2026-12-20 UTC · Claude (AI): recorded Silver Tide Lane, the house at
   1 Silver Tide Lane, N3, as Wayfarer's first official residence for a person
   who is not a project collaborator (`residences/silver-tide-lane/`). The
-  family app built on it is private, in the project Drive. Files from that app
-  were published here by mistake (#3) and withdrawn (#4); at the founder's
-  decision, this repository's history was then rewritten so that they are no
-  longer in it, and this entry replaces the commits of #3 to #5.
+  family app built on it is private, in the project Drive. This entry replaces
+  the earlier commits about it, after the repository's history was rewritten
+  at the founder's decision. The handbook's incident report of 2026-12-20
+  says what happened.
 - 2026-12-20 UTC · Claude (AI): Jason decided that the run records live in the
   project Drive. Copied all of them to `Wayfarer-Commons/Private-Records/`
   there: the Commons editions, their software and inputs (open-worlds-private
