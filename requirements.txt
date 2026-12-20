@@ -1,0 +1,6 @@
+# What the checks need beyond the standard library, pinned as Open Worlds
+# pins it for the same check (its .github/workflows/test.yml). Install with:
+#   python3 -m pip install -r requirements.txt
+
+# The world integration smoke test (wayfarer/integration/smoke.py).
+numpy==2.3.5
