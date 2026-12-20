@@ -18,7 +18,7 @@ names each one's source commit and SHA-256.
 | Path | What it is |
 | --- | --- |
 | [wayfarer/](wayfarer/README.md) | The Commons: [civic rooms and the desk](wayfarer/civic/README.md), the [72-hour Archipelago edition](wayfarer/archipelago/README.md), the [native runtime](wayfarer/runtime/README.md), [world integration](wayfarer/integration/README.md), [hosted components](wayfarer/hosted/README.md), the [elected geography](wayfarer/geography/README.md), the [December 9 edition wiring](wayfarer/editions/neuromod-admin-100-01/) and the [extended-run catalog](wayfarer/runs/README.md) |
-| [residences/silver-tide-cove/](residences/silver-tide-cove/README.md) | Silver Tide Cove, the first residence: the family edition made for the house at 1 Silver Tide Lane, N3 (music, a book, an invitation and the island as one offline file) |
+| [residences/silver-tide-lane/](residences/silver-tide-lane/README.md) | Silver Tide Lane, the first residence: the house at 1 Silver Tide Lane, N3, and where it is in the code |
 | [run_kaggle_48h_wayfarer_archipelago.py](run_kaggle_48h_wayfarer_archipelago.py) | The N3 runner: Glion v9.5.0's synthetic ocean at N3, with N4 as relay, in five-minute intervals kept in a SQLite ledger that resumes after interruption |
 | [docs/](docs/Wayfarer-Commons-Integration-Protocol-v1.0.md) | The integration protocol: what a world needs to provide |
 | [tests/](tests/) | The tests Open Worlds and Glion ran on this code |
