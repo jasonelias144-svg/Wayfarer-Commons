@@ -1,0 +1,663 @@
+{
+  "records": [
+    {
+      "evidence": [
+        {
+          "artifact": "Wayfarer-Expedition-1.zip",
+          "bytes": 20800,
+          "sha256": "7abdd17d3532d2871d6826bd8a9d4a07b63af216dd1d0304ae27ec11316839b9"
+        }
+      ],
+      "family": "main edition",
+      "id": "wayfarer-expedition-1",
+      "metrics": {
+        "events": 229,
+        "model_actions": 190,
+        "paths": 41,
+        "places": 24,
+        "returning_residents": 11,
+        "rostered": 12,
+        "scheduled_end_utc": "2026-11-27T06:02:40.646Z",
+        "scheduled_start_utc": "2026-11-27T03:02:40.646Z"
+      },
+      "status": "closed",
+      "verification": "original commons.report replayer reproduced state from the ZIP and the event count from its trail"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "Long-Watch-1.zip",
+          "bytes": 614603,
+          "sha256": "f7fdf9bf3fd0a70d5455740b7b2b0bc2811da156837502251feb82d3383f5512"
+        },
+        {
+          "artifact": "verified-status.json",
+          "bytes": 94237,
+          "sha256": "3d68abb0e51ffa79f82c640677df12f9436e04d52e30c7a97ddb35d1ddabda09"
+        },
+        {
+          "artifact": "collected.json",
+          "bytes": 188,
+          "sha256": "71bf52e90529081cfeea070f3a4e643757c75e1310ff82a724d0e64158f5cbed"
+        }
+      ],
+      "family": "main edition",
+      "id": "long-watch-01",
+      "metrics": {
+        "accepted": 300,
+        "failed_attempts": 13,
+        "five_minute_action_counts": [
+          28,
+          24,
+          27,
+          22,
+          21,
+          25,
+          26,
+          26,
+          27,
+          25,
+          27,
+          22
+        ],
+        "guest_radio_records": 1,
+        "largest_gap_seconds": 55.0,
+        "model_configurations": 4,
+        "operator_actions": 36,
+        "residents": 12,
+        "scheduled_end_utc": "2026-12-01T06:23:55+00:00",
+        "scheduled_start_utc": "2026-12-01T05:23:55+00:00",
+        "worlds_touched": 12
+      },
+      "status": "closed",
+      "verification": "archive CRC, ledger-head agreement and counts reconciled across the collector, ZIP status and five-minute bins"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "Birthday-Watch-2026.zip",
+          "bytes": 3593914,
+          "sha256": "3eea1d0c436ea1e60eb474fc75854fa0b6d46bf97771140dfd66f909198ef37c"
+        },
+        {
+          "artifact": "verified-status.json",
+          "bytes": 339842,
+          "sha256": "6f422bc10f916c90240dab35e2ac24c1cbc57699b20c7ea12efb71d1883bf79e"
+        },
+        {
+          "artifact": "collected.json",
+          "bytes": 791,
+          "sha256": "1fb296caadb8ba190d5f262afdca139e919803e264c8bc8719f1c635be071b4d"
+        }
+      ],
+      "family": "main edition",
+      "id": "birthday-watch-2026",
+      "metrics": {
+        "accepted": 759,
+        "bells": 17,
+        "failed_attempts": 149,
+        "five_minute_action_counts": [
+          35,
+          29,
+          32,
+          33,
+          29,
+          29,
+          29,
+          30,
+          26,
+          24,
+          25,
+          20,
+          0,
+          0,
+          8,
+          26,
+          21,
+          23,
+          19,
+          21,
+          19,
+          19,
+          19,
+          19,
+          23,
+          19,
+          19,
+          18,
+          19,
+          20,
+          18,
+          19,
+          16,
+          18,
+          19,
+          16
+        ],
+        "guest_radio_records": 0,
+        "largest_gap_seconds": 837.0,
+        "model_configurations": 5,
+        "operator_actions": 60,
+        "residents": 20,
+        "rests": 16,
+        "scheduled_end_utc": "2026-12-02T07:47:04+00:00",
+        "scheduled_start_utc": "2026-12-02T04:47:04+00:00",
+        "worlds_touched": 18
+      },
+      "status": "closed",
+      "verification": "archive CRC, ledger-head agreement and counts reconciled across the collector, ZIP status and five-minute bins"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "sky-collected.json",
+          "bytes": 381,
+          "sha256": "2a171d5466e875c366f72156cf613a57b8432ef25f403d4c509e0b54d568e576"
+        },
+        {
+          "artifact": "sky-final.json",
+          "bytes": 92,
+          "sha256": "3d4cb9679c850fda8edc7432e495aa8c7d16820f2945c31f0db22469e48522d1"
+        }
+      ],
+      "family": "attached world",
+      "id": "birthday-observatory",
+      "metrics": {
+        "dark_intervals": 7,
+        "generated_geometry_verified": true,
+        "observations": 57,
+        "stars": 44,
+        "strokes": 50
+      },
+      "scope": "separate private Observatory sidecar",
+      "status": "verified",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "finished.json",
+          "bytes": 714,
+          "sha256": "1f95492ada313ff363275e8b5e2d1a3b82837ad866d770b948249cfef7042322"
+        },
+        {
+          "artifact": "final.json",
+          "bytes": 1818,
+          "sha256": "1542586d0bc48df20df06d712efbf94ba3d270f95182f5eccc18e2f64730023f"
+        }
+      ],
+      "family": "main edition",
+      "id": "open-day-20261203",
+      "limits": "Clock coverage measures verified worker time. A covered clock interval can contain no resident action.",
+      "metrics": {
+        "breaks": 2,
+        "clock_actors": 30,
+        "elapsedUnconfirmedMs": 2544765,
+        "failures": 3,
+        "kinds": {
+          "copy": 4,
+          "discuss": 3,
+          "garden": 14,
+          "lawn-note": 42,
+          "leave": 1,
+          "puzzle": 6,
+          "read": 51,
+          "read-other": 1,
+          "remember": 5,
+          "rest": 1,
+          "visit": 25,
+          "write": 1
+        },
+        "last_host_utc": "2026-12-04T19:55:17.196Z",
+        "observed_clock_ms": 83855235,
+        "quietAfterLastSuccessfulChoiceMs": 75881767,
+        "scheduled_end_utc": "2026-12-04T19:55:17.196Z",
+        "scheduled_start_utc": "2026-12-03T19:55:17.196Z",
+        "structural_receipts": 157,
+        "successfulEngineProfiles": 6,
+        "turns": 154,
+        "uniqueSuccessfulResidents": 30
+      },
+      "status": "closed",
+      "verification": "named hosted clock and local closing receipt agreed; independently counted ordered resident receipt files"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "finished.json",
+          "bytes": 1407,
+          "sha256": "1b5de193d3a01ceea8b99db7e52755975fba926cf457a7244767e5495be9ed14"
+        },
+        {
+          "artifact": "Commons-Day-Aggregates.zip",
+          "bytes": 94353,
+          "sha256": "c3d640ccc79f5700ef3095460a852dd5cec0a0609b1c3cdd1fce6f161f4978ac"
+        }
+      ],
+      "family": "main edition",
+      "id": "commons-source-day-01",
+      "limits": "Clock coverage measures verified worker time. A covered clock interval can contain no resident action.",
+      "metrics": {
+        "breaks": 1,
+        "clock_actors": 40,
+        "failures": 194,
+        "five_minute_intervals": {
+          "expected_bins": 432,
+          "present": 409,
+          "unobserved": 23
+        },
+        "hourly_bins": 36,
+        "kinds": {
+          "discuss": 31,
+          "duet-answer": 1,
+          "duet-listen": 1,
+          "duet-open": 3,
+          "edition-admission": 89,
+          "edition-field-task": 334,
+          "game": 1,
+          "lawn-note": 57,
+          "library-ask": 2,
+          "local-admin": 1,
+          "night-sky": 1,
+          "path-go-center": 39,
+          "path-go-circle": 85,
+          "path-go-homes": 3,
+          "path-go-library": 3,
+          "path-go-listening": 100,
+          "path-look": 290,
+          "path-signal": 1,
+          "path-words": 63,
+          "planet-look": 1,
+          "puzzle": 13,
+          "read": 193,
+          "rest": 60,
+          "template-collection": 2,
+          "visit": 28,
+          "write": 1
+        },
+        "last_host_utc": "2026-12-06T08:00:00.000Z",
+        "observed_clock_ms": 122393978,
+        "scheduled_end_utc": "2026-12-06T08:00:00.000Z",
+        "scheduled_start_utc": "2026-12-04T20:00:00.000Z",
+        "structural_receipts": 1597,
+        "turns": 1403,
+        "unconfirmed_elapsed_ms": 7206022
+      },
+      "scope": "A separate December 4\u20136 edition. Its 37 JSON aggregate reports are available byte-for-byte in source-day-hourly.zip.",
+      "status": "closed",
+      "verification": "named hosted clock and local closing receipt agreed; independently counted ordered resident receipt files"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "clock.json",
+          "bytes": 623,
+          "sha256": "d2e91426b1d74836d55c71156711c2dff64e472f213cddffb01d7ab585968310"
+        }
+      ],
+      "family": "main edition",
+      "id": "neuromod-score-relay-01",
+      "limits": "The cutoff elapsed. No final close was recorded by the named hosted clock during this readback. These metrics are a verified prefix.",
+      "metrics": {
+        "answered": 29,
+        "breaks": 6,
+        "checkedLocal": 105,
+        "clock_actors": 3,
+        "failures": 0,
+        "kinds": {
+          "answer": 29,
+          "open": 30,
+          "pass": 7,
+          "rest": 5,
+          "score-reading": 34
+        },
+        "last_host_utc": "2026-12-10T02:00:41.859Z",
+        "observed_clock_ms": 62056940,
+        "publishedDuets": 30,
+        "scheduled_end_utc": "2026-12-10T20:40:39.353Z",
+        "scheduled_start_utc": "2026-12-09T08:40:39.353Z",
+        "slots": 35,
+        "turns": 105
+      },
+      "status": "awaiting close",
+      "verification": "the original verify.mjs compared all local receipts with the named hosted watch and its paginated duet results"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-report.json",
+          "bytes": 3852,
+          "sha256": "c2143e2a993640d4a0163bc5f5d38e660dbb13e199e4e98ad196cdcad1d0aadd"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "monarch-orchard-league",
+      "metrics": {
+        "completed_games": 72,
+        "unfinished_games": 1
+      },
+      "scope": "Orchard league stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-workshop.json",
+          "bytes": 40376,
+          "sha256": "40667beee083e18e6265c8f842a0338d57e0b711133fb94711ad68e9540d7c08"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "monarch-inventors-workshop",
+      "metrics": {
+        "completed_games": 165,
+        "designs": 26
+      },
+      "scope": "Inventors\u2019 Workshop stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-crossings.json",
+          "bytes": 10588,
+          "sha256": "d2368ccf47345f0ee08bcd0f0d37083004346b44a3073da3b7a156ac39ca1e04"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "crossings-table",
+      "metrics": {
+        "games": 24,
+        "name_ballots": 12,
+        "pairs": 12,
+        "revisions": 12
+      },
+      "scope": "Crossings table stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-poetry.json",
+          "bytes": 4127,
+          "sha256": "3d1a0fc6ff8d7f3a8d93d9924a6ab40ef6e4c63b24fe63d66e5044265fa122fd"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "poetry-rooms",
+      "metrics": {
+        "gatherings": 254,
+        "outcomes": {
+          "accepted_lines": 297,
+          "complete": 58,
+          "rejected_offers": 687,
+          "rooms_founded": 18,
+          "unfinished after three offers": 196,
+          "votes_adopt": 52,
+          "votes_decline": 61
+        },
+        "rooms": 24
+      },
+      "scope": "Poetry Rooms stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-poetry.json",
+          "bytes": 4245,
+          "sha256": "244c97d6b975267cdb8741c256f528fce8f6ed1b532a9bb816c87c9ce169450f"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "poetry-page",
+      "metrics": {
+        "gatherings": 183,
+        "outcomes": {
+          "accepted_lines": 127,
+          "complete": 14,
+          "rejected_offers": 561,
+          "rooms_founded": 18,
+          "time limit": 1,
+          "unfinished after three offers": 168,
+          "votes_adopt": 45,
+          "votes_decline": 40
+        },
+        "rooms": 24
+      },
+      "scope": "Poetry Page stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 559,
+          "sha256": "9ed5d2bf1cbb47a1a1bcc0c6238a7986cd89dfdc1d9605377c07f3e1f43944b2"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "shadow-foundry",
+      "metrics": {
+        "ambiguous": 134,
+        "changed": 86,
+        "changed_tabs": 116,
+        "changed_with_audit_witness": 86,
+        "distinct_casts": 48,
+        "mean_compatible": 3.486,
+        "shifts": 144,
+        "unchanged_under_ambiguity": 48,
+        "unique": 10
+      },
+      "scope": "Shadow Foundry stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 686,
+          "sha256": "c182e354588a8885f1613fd3c6b1a88b1dfa65b98286c27a48e150ac0fc3486d"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "fractal-garden",
+      "metrics": {
+        "checkpoints": 134,
+        "gardener_choices": 76,
+        "growth": {
+          "composted": 1536,
+          "contact_opportunities": 32159,
+          "deepest_fork": 6,
+          "forks": 96416,
+          "furthest_landing": 121.08,
+          "gardener_turns": 76,
+          "hybrids": 1574,
+          "learning_updates": 45854,
+          "living_segments": 11735,
+          "mobile": 16,
+          "rooted": 73,
+          "rooted_bank": 8,
+          "rooted_gardener": 13,
+          "rooted_landing": 1558,
+          "rooted_opening": 30,
+          "segments": 407199,
+          "tick": 3600
+        },
+        "verified_through": 3600
+      },
+      "scope": "Fractal Garden stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 147,
+          "sha256": "a20f94e4a12782c097a4ec4f1edafcca4b7bced2800f1151e603ac749d75f4da"
+        }
+      ],
+      "family": "independent world lineage",
+      "id": "folded-post",
+      "metrics": {
+        "complete_return_pairs": 0,
+        "copied_reverse_possible": 0,
+        "deliveries": 0,
+        "dispatches": 24,
+        "paid_bells": 144,
+        "reverse_tests": 0
+      },
+      "scope": "Folded Post stand-alone edition. Results belong to that edition.",
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verification.json",
+          "bytes": 883,
+          "sha256": "dc29014ce9caddd4c357d1000901c3a7eaa94483bb5d92ba1530573c9c79afeb"
+        }
+      ],
+      "family": "music edition",
+      "id": "bach-score-concert",
+      "metrics": {
+        "frames": 432634,
+        "listener_seats": 3,
+        "locationChecks": 243,
+        "movements": 116,
+        "musicSeconds": 21631.7,
+        "wallSeconds": 12600.009896949
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 558,
+          "sha256": "bfe2e08268bdc31f9dd7ff37d92b6891eb8c866fd83b8a70e0ea66d801494a5d"
+        }
+      ],
+      "family": "music edition",
+      "id": "chaconne-three-listenings",
+      "metrics": {
+        "frames": 45015,
+        "wall_seconds": 2250.79213351
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 244,
+          "sha256": "af42be1d70608fe8fb2897f50401c8b70843a58ec588bc798afe270d29443ca2"
+        }
+      ],
+      "family": "music edition",
+      "id": "chaconne-return-listenings",
+      "metrics": {
+        "elapsed": 2250.783158669,
+        "frames": 45015,
+        "pass_frames": [
+          10003,
+          20007,
+          15005
+        ],
+        "seconds": 2250.7608163265304
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified-listenings.json",
+          "bytes": 2194,
+          "sha256": "aa4ab085ff721a823c85d47dd6dd3aa18d2f8ec1c9464eccd5ed088b2da0d173"
+        }
+      ],
+      "family": "music edition",
+      "id": "pocket-bach-study",
+      "limits": "The original receipt distinguishes recovered tails and events taken from a matching replay.",
+      "metrics": {
+        "piano_decoded_samples": 13183216,
+        "piano_seconds": 823.946,
+        "violin_music_seconds": 2250.760875
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 883,
+          "sha256": "bde82f44cee8f67e21413636cf86c7267d2f90133da53169bb074be281433784"
+        }
+      ],
+      "family": "music edition",
+      "id": "art-of-fugue-matinee",
+      "limits": "This is the matinee artifact; the separate paced encore has its own checkpoint.",
+      "metrics": {
+        "last_partial_frame_samples": 427,
+        "messages_verified": 5,
+        "recording_samples": 74810027
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "verified.json",
+          "bytes": 1625,
+          "sha256": "3b64d1ecc89cfab061ec5cfe0d7c68b61a509974fd239e6ba43f7dd6c7228213"
+        }
+      ],
+      "family": "music edition",
+      "id": "open-bandstand",
+      "metrics": {
+        "cyclesWithBothGuests": 74,
+        "cyclesWithOverlappingGuestNotes": 74,
+        "framesWithClock": 390,
+        "observedCycles": 390,
+        "scheduledCycles": 390,
+        "unconfirmed": 0
+      },
+      "status": "collected",
+      "verification": "collector receipt read and hashed"
+    },
+    {
+      "evidence": [
+        {
+          "artifact": "now.json",
+          "bytes": 167,
+          "sha256": "b235dbacc375903275ef64d26636f1ba6fe7ad410ba84795a5f752070d608354"
+        }
+      ],
+      "family": "music edition",
+      "id": "art-of-fugue-paced-encore",
+      "limits": "The retained clock says playing. This checkpoint does not establish that the encore finished.",
+      "metrics": {
+        "concert_seconds": 900.35,
+        "frames": 18007,
+        "observed_utc": "2026-12-03T11:05:34+00:00"
+      },
+      "status": "last available checkpoint",
+      "verification": "collector receipt read and hashed"
+    }
+  ],
+  "schema": 1,
+  "scope": "Earlier extended Commons editions, collected stand-alone world lineages, and music editions from the retained workspaces. The latest 100-resident edition is documented separately. Numeric projections exclude personal text and model prompts."
+}

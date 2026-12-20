@@ -1,0 +1,50 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      # The Open Worlds commit whose world/ package the Wayfarer code imports
+      # (README.md, "Run the checks"). Change it only together with a check
+      # that the Wayfarer code still passes against the new commit.
+      OPEN_WORLDS_COMMIT: 08fdf670322f3ca29e030980e7cb10fce71855fc
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: jasonelias144-svg/open-worlds
+          ref: ${{ env.OPEN_WORLDS_COMMIT }}
+          path: .open-worlds
+          sparse-checkout: world
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 --version
+      - run: python3 -m pip install -r requirements.txt
+      - name: Copied files match their sources
+        run: python3 tools/check_provenance.py
+      - name: Archived Wayfarer Commons files
+        run: |
+          python3 wayfarer/verify_archive.py
+          python3 wayfarer/runs/neuromod-admin-100-01/verify.py
+      - name: Register a world and replay its visits
+        env:
+          PYTHONPATH: ${{ github.workspace }}/.open-worlds
+        run: |
+          python3 -IB wayfarer/integration/smoke.py
+          python3 -B -m wayfarer.civic.check -v
+          python3 -B -m wayfarer.civic.rehearse
+          python3 -B -m unittest wayfarer.archipelago.check wayfarer.archipelago.report_check wayfarer.archipelago.resident_check
+          python3 -B -m wayfarer.archipelago.rehearse
+      - name: Tests
+        env:
+          PYTHONPATH: ${{ github.workspace }}/.open-worlds
+        run: python3 -B -m unittest discover -s tests -t . -v
+      - name: N3 runner, a dry run and its resume
+        run: |
+          out="$RUNNER_TEMP/n3"
+          python3 -B run_kaggle_48h_wayfarer_archipelago.py --profile dryrun --out-dir "$out"
+          python3 -B run_kaggle_48h_wayfarer_archipelago.py --profile dryrun --out-dir "$out" --resume

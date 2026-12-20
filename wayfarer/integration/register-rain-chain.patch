@@ -1,0 +1,51 @@
+--- a/admin_cabin/templates.py
++++ b/admin_cabin/templates.py
+@@ -2,7 +2,7 @@
+ 
+ from commons import rooms
+ 
+-from . import carillon
++from . import carillon, rain_chain
+ 
+ CUE = "cuebook"
+ V1_KINDS = (
+@@ -55,7 +55,12 @@
+     CATALOG[kind+"@1"] = {"kind": kind, "title": title, "purpose": purpose, "rule": "open"}
+ 
+ 
++CATALOG[rain_chain.TEMPLATE] = rain_chain.CATALOG_ENTRY
++
++
+ def fresh(kind, seed):
++    if kind == rain_chain.KIND:
++        return rain_chain.fresh(seed)
+     if kind in COMPOSITION:
+         return {"deskVisits": 0}
+     if kind == "carillon":
+@@ -66,6 +71,8 @@
+ 
+ 
+ def options(kind, state):
++    if kind == rain_chain.KIND:
++        return rain_chain.options(state)
+     if kind in COMPOSITION:
+         return ["Consult the exercise desk"]
+     if kind == "carillon":
+@@ -81,6 +88,8 @@
+ 
+ 
+ def apply(kind, state, choice, words, actor):
++    if kind == rain_chain.KIND:
++        return rain_chain.apply(state, choice, words, actor)
+     if kind in COMPOSITION:
+         if choice != "Consult the exercise desk":
+             raise ValueError("Choose the exercise desk")
+@@ -103,6 +112,8 @@
+ 
+ 
+ def exhibit(kind, state):
++    if kind == rain_chain.KIND:
++        return rain_chain.exhibit(state)
+     if kind in COMPOSITION:
+         return {"caption": COMPOSITION[kind][1], "deskVisits": state["deskVisits"]}
+     if kind == "carillon":

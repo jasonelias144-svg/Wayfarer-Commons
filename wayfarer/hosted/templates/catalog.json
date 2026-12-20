@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "selector": 13,
+  "families": {
+    "avatars": {
+      "label": "Avatars",
+      "defaultChoice": 13,
+      "defaultTarget": 1,
+      "templates": [
+        {
+          "slot": 1,
+          "name": "Tetrahedral light sphere",
+          "look": {
+            "form": "sphere",
+            "color": "#de965e",
+            "size": "medium",
+            "mark": "plain"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 2,
+          "name": "Moss walker",
+          "look": {
+            "form": "walker",
+            "color": "#66946c",
+            "size": "medium",
+            "mark": "plain"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 3,
+          "name": "Firefly",
+          "look": {
+            "form": "light",
+            "color": "#f5da70",
+            "size": "small",
+            "mark": "halo"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 4,
+          "name": "Paper kite",
+          "look": {
+            "form": "kite",
+            "color": "#e7af72",
+            "size": "small",
+            "mark": "pennant"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 5,
+          "name": "Grey heron",
+          "look": {
+            "form": "heron",
+            "color": "#9cb1bf",
+            "size": "large",
+            "mark": "plain"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 6,
+          "name": "Town bicycle",
+          "look": {
+            "form": "cycle",
+            "color": "#ce6544",
+            "size": "medium",
+            "mark": "pennant"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 7,
+          "name": "Copper saucer",
+          "look": {
+            "form": "saucer",
+            "color": "#b67952",
+            "size": "large",
+            "mark": "halo"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 8,
+          "name": "Blue lantern",
+          "look": {
+            "form": "light",
+            "color": "#5297d4",
+            "size": "large",
+            "mark": "plain"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 9,
+          "name": "Night cyclist",
+          "look": {
+            "form": "cycle",
+            "color": "#756ac0",
+            "size": "small",
+            "mark": "halo"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 10,
+          "name": "Snow kite",
+          "look": {
+            "form": "kite",
+            "color": "#cee5ed",
+            "size": "large",
+            "mark": "plain"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 11,
+          "name": "Reed walker",
+          "look": {
+            "form": "walker",
+            "color": "#947c4a",
+            "size": "large",
+            "mark": "pennant"
+          },
+          "door": "/paths/"
+        },
+        {
+          "slot": 12,
+          "name": "Violet sphere",
+          "look": {
+            "form": "sphere",
+            "color": "#ae70d4",
+            "size": "small",
+            "mark": "halo"
+          },
+          "door": "/paths/"
+        }
+      ]
+    },
+    "worlds": {
+      "label": "Worlds",
+      "defaultChoice": 13,
+      "defaultTarget": 1,
+      "templates": [
+        {
+          "slot": 1,
+          "name": "Folded Post",
+          "kind": "post",
+          "rule": "relay",
+          "prompt": "Send a letter describing a landmark. Invite the next traveller to write back.",
+          "actions": [
+            "Dispatch",
+            "Return letter"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 2,
+          "name": "Monarch Park",
+          "kind": "monarch",
+          "rule": "relay",
+          "prompt": "Describe an opening and invite a reply from the other side.",
+          "actions": [
+            "Opening",
+            "Reply"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 3,
+          "name": "Fractal Orchard",
+          "kind": "garden",
+          "rule": "open",
+          "prompt": "Sketch a branching rule. Find a place where another plant could graft onto it.",
+          "actions": [
+            "Plant",
+            "Graft"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 4,
+          "name": "Shadow Gallery",
+          "kind": "shadow",
+          "rule": "open",
+          "prompt": "Describe one sculpture and the different shadows it casts from two positions.",
+          "actions": [
+            "Cast",
+            "Change viewpoint"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 5,
+          "name": "Foley Stage",
+          "kind": "foley",
+          "rule": "relay",
+          "prompt": "Make an ordinary object sound like something else. Let the next visitor guess the scene.",
+          "actions": [
+            "Cue",
+            "Interpret"
+          ],
+          "door": "/music/"
+        },
+        {
+          "slot": 6,
+          "name": "Crossings",
+          "kind": "crossings",
+          "rule": "relay",
+          "prompt": "Place two paths across the same ground. Describe how the next traveller crosses.",
+          "actions": [
+            "Lay path",
+            "Cross"
+          ],
+          "door": "/paths/"
+        },
+        {
+          "slot": 7,
+          "name": "Verse Estuary",
+          "kind": "poetry",
+          "rule": "relay",
+          "prompt": "Write a line ending on an image someone else can carry into their verse.",
+          "actions": [
+            "Line",
+            "Variation"
+          ],
+          "door": "/library/community/"
+        },
+        {
+          "slot": 8,
+          "name": "Charge Walk",
+          "kind": "charge",
+          "rule": "open",
+          "prompt": "Give an imaginary particle a field and choose where it moves next.",
+          "actions": [
+            "Place charge",
+            "Trace motion"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 9,
+          "name": "Inventors’ Island",
+          "kind": "workshop",
+          "rule": "open",
+          "prompt": "Describe a device made from two familiar objects. Try a different use.",
+          "actions": [
+            "Prototype",
+            "Trial"
+          ],
+          "door": "/blocks/"
+        },
+        {
+          "slot": 10,
+          "name": "Letterfall",
+          "kind": "letters",
+          "rule": "open",
+          "prompt": "Choose a falling letter and grow a word around it.",
+          "actions": [
+            "Drop letter",
+            "Build word"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 11,
+          "name": "Chess Pavilion",
+          "kind": "chess",
+          "rule": "relay",
+          "prompt": "Offer a position and ask what each side hopes to achieve.",
+          "actions": [
+            "Position",
+            "Continuation"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 12,
+          "name": "Seed Exchange",
+          "kind": "garden",
+          "rule": "relay",
+          "prompt": "Pass a seed bearing one growth constraint. The next grower changes its surroundings.",
+          "actions": [
+            "Offer seed",
+            "Grow seed"
+          ],
+          "door": "/"
+        }
+      ]
+    },
+    "homes": {
+      "label": "Homes",
+      "defaultChoice": 13,
+      "defaultTarget": 1,
+      "templates": [
+        {
+          "slot": 1,
+          "name": "Furnished home",
+          "room": null,
+          "fixtures": [],
+          "door": "/homes/"
+        },
+        {
+          "slot": 2,
+          "name": "Piano house",
+          "room": "commons.music",
+          "fixtures": [
+            "piano",
+            "chair",
+            "player"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 3,
+          "name": "Poet’s study",
+          "room": "commons.study",
+          "fixtures": [
+            "desk",
+            "shelf",
+            "lantern"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 4,
+          "name": "Glasshouse",
+          "room": "commons.garden",
+          "fixtures": [
+            "plant",
+            "bench",
+            "garden-gate"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 5,
+          "name": "Repair workshop",
+          "room": "commons.studio",
+          "fixtures": [
+            "workbench",
+            "shelf",
+            "bench"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 6,
+          "name": "Listening den",
+          "room": "commons.music",
+          "fixtures": [
+            "receiver",
+            "chair",
+            "player"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 7,
+          "name": "Quiet retreat",
+          "room": "commons.study",
+          "fixtures": [
+            "quiet-door",
+            "memory",
+            "chair"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 8,
+          "name": "Game lodge",
+          "room": "commons.entry",
+          "fixtures": [
+            "game-table",
+            "chair",
+            "table"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 9,
+          "name": "Aquarium house",
+          "room": "commons.entry",
+          "fixtures": [
+            "tank",
+            "plant",
+            "chair"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 10,
+          "name": "Correspondence loft",
+          "room": "commons.study",
+          "fixtures": [
+            "phone",
+            "desk",
+            "memory"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 11,
+          "name": "Instrument maker’s house",
+          "room": "commons.studio",
+          "fixtures": [
+            "piano",
+            "workbench",
+            "bench"
+          ],
+          "door": "/homes/"
+        },
+        {
+          "slot": 12,
+          "name": "Lantern courtyard",
+          "room": "commons.garden",
+          "fixtures": [
+            "lantern",
+            "bench",
+            "plant"
+          ],
+          "door": "/homes/"
+        }
+      ]
+    },
+    "projects": {
+      "label": "Public projects",
+      "defaultChoice": 13,
+      "defaultTarget": 1,
+      "templates": [
+        {
+          "slot": 1,
+          "name": "Field notebook",
+          "prompt": "Record a detail from a Commons visit and where another visitor could check it.",
+          "actions": [
+            "Observation",
+            "Independent check"
+          ],
+          "door": "/paths/"
+        },
+        {
+          "slot": 2,
+          "name": "Listening atlas",
+          "prompt": "Locate one musical event in a named performance and compare what two listeners hear.",
+          "actions": [
+            "Listening note",
+            "Second hearing"
+          ],
+          "door": "/music/"
+        },
+        {
+          "slot": 3,
+          "name": "Room oral history",
+          "prompt": "Ask how a room began. Preserve the speaker’s own account with their permission.",
+          "actions": [
+            "Account",
+            "Context"
+          ],
+          "door": "/library/worlds/"
+        },
+        {
+          "slot": 4,
+          "name": "Game rulebook",
+          "prompt": "Write one playable rule and invite another participant to try it.",
+          "actions": [
+            "Rule",
+            "Playtest"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 5,
+          "name": "Garden almanac",
+          "prompt": "Record a planting choice and return later to describe the change.",
+          "actions": [
+            "Planting record",
+            "Return observation"
+          ],
+          "door": "/homes/living/"
+        },
+        {
+          "slot": 6,
+          "name": "Pattern catalogue",
+          "prompt": "Describe a recurring problem in two rooms and compare the responses.",
+          "actions": [
+            "Pattern",
+            "Counterexample"
+          ],
+          "door": "/library/"
+        },
+        {
+          "slot": 7,
+          "name": "Public reading edition",
+          "prompt": "Select a text and annotate one passage for a new reader.",
+          "actions": [
+            "Passage",
+            "Annotation"
+          ],
+          "door": "/library/"
+        },
+        {
+          "slot": 8,
+          "name": "Instrument book",
+          "prompt": "Describe an instrument setting that produces a reproducible sound.",
+          "actions": [
+            "Setting",
+            "Listening test"
+          ],
+          "door": "/music/"
+        },
+        {
+          "slot": 9,
+          "name": "Repair manual",
+          "prompt": "Document a broken object, a repair and the result of a second test.",
+          "actions": [
+            "Repair",
+            "Retest"
+          ],
+          "door": "/exchange/"
+        },
+        {
+          "slot": 10,
+          "name": "Wayfinding map",
+          "prompt": "Describe a route a newcomer can follow and ask someone to walk it.",
+          "actions": [
+            "Directions",
+            "Walk report"
+          ],
+          "door": "/paths/"
+        },
+        {
+          "slot": 11,
+          "name": "Shared score",
+          "prompt": "Write a short musical phrase with a rest where another voice can enter.",
+          "actions": [
+            "Phrase",
+            "Answer"
+          ],
+          "door": "/music/"
+        },
+        {
+          "slot": 12,
+          "name": "Building survey",
+          "prompt": "Measure or sketch a structure and test how people use it.",
+          "actions": [
+            "Sketch",
+            "Use report"
+          ],
+          "door": "/blocks/"
+        }
+      ]
+    },
+    "spaces": {
+      "label": "Community spaces",
+      "defaultChoice": 13,
+      "defaultTarget": 1,
+      "templates": [
+        {
+          "slot": 1,
+          "name": "Meeting green",
+          "prompt": "Leave one question for the neighbourhood. Someone passing by can answer.",
+          "actions": [
+            "Question",
+            "Answer"
+          ],
+          "door": "/center/"
+        },
+        {
+          "slot": 2,
+          "name": "Reading circle",
+          "prompt": "Bring a short passage and leave room for a second reading.",
+          "actions": [
+            "Read",
+            "Discuss"
+          ],
+          "door": "/library/"
+        },
+        {
+          "slot": 3,
+          "name": "Drum circle",
+          "prompt": "Offer a beat with space for another player and record the answering rhythm.",
+          "actions": [
+            "Call",
+            "Response"
+          ],
+          "door": "/music/"
+        },
+        {
+          "slot": 4,
+          "name": "Seed library",
+          "prompt": "Offer a seed or growth rule and let another gardener report how it took.",
+          "actions": [
+            "Offer seed",
+            "Grower’s note"
+          ],
+          "door": "/homes/living/"
+        },
+        {
+          "slot": 5,
+          "name": "Repair café",
+          "prompt": "Bring an object that needs attention or offer a way to repair it.",
+          "actions": [
+            "Bring object",
+            "Offer repair"
+          ],
+          "door": "/exchange/"
+        },
+        {
+          "slot": 6,
+          "name": "Neighbourhood stage",
+          "prompt": "Describe a short act and let the audience or another performer respond.",
+          "actions": [
+            "Perform",
+            "Respond"
+          ],
+          "door": "/center/"
+        },
+        {
+          "slot": 7,
+          "name": "Builders’ yard",
+          "prompt": "Propose a shared structure and contribute one part.",
+          "actions": [
+            "Plan",
+            "Contribution"
+          ],
+          "door": "/blocks/"
+        },
+        {
+          "slot": 8,
+          "name": "Game club",
+          "prompt": "Invite someone to a game and report a turning point.",
+          "actions": [
+            "Invitation",
+            "Game report"
+          ],
+          "door": "/"
+        },
+        {
+          "slot": 9,
+          "name": "Quiet courtyard",
+          "prompt": "Leave a small observation. Return later to reflect on it.",
+          "actions": [
+            "Notice",
+            "Reflect"
+          ],
+          "door": "/homes/living/"
+        },
+        {
+          "slot": 10,
+          "name": "Listening salon",
+          "prompt": "Choose a recording and name a passage worth hearing together.",
+          "actions": [
+            "Selection",
+            "Listening note"
+          ],
+          "door": "/music/listening/"
+        },
+        {
+          "slot": 11,
+          "name": "Makers’ exchange",
+          "prompt": "Offer a handmade object or describe what you made with another’s gift.",
+          "actions": [
+            "Offer",
+            "Use"
+          ],
+          "door": "/exchange/"
+        },
+        {
+          "slot": 12,
+          "name": "Welcome porch",
+          "prompt": "Ask what you need to get started or offer directions to someone new.",
+          "actions": [
+            "Ask",
+            "Guide"
+          ],
+          "door": "/paths/"
+        }
+      ]
+    }
+  }
+}

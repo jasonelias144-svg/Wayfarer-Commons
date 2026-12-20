@@ -1,0 +1,1495 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>The ADMIN cabin · Open Worlds</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10191c;
+      --panel: #162226;
+      --ink: #eeeede;
+      --dim: #adc0bd;
+      --line: #344549;
+      --mint: #9ae0cd;
+      --amber: #f5bf77;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+      --sans: "Inter", system-ui, sans-serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.5 var(--sans);
+    }
+    main,
+    header > div {
+      max-width: 1400px;
+      margin: auto;
+    }
+    main {
+      padding: 30px clamp(15px, 4vw, 66px) 42px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: #142024;
+    }
+    header > div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px clamp(15px, 4vw, 66px);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 13px var(--mono);
+      letter-spacing: 0.11em;
+    }
+    .mark {
+      width: 26px;
+      height: 26px;
+      display: inline-block;
+      border: 1px solid var(--mint);
+      border-radius: 50%;
+      position: relative;
+    }
+    .mark:before,
+    .mark:after {
+      content: "";
+      position: absolute;
+      inset: 4px 9px;
+      border-radius: 50%;
+      border: 1px solid var(--mint);
+      transform: rotate(40deg);
+    }
+    .mark:after {
+      transform: rotate(-40deg);
+    }
+    .mini,
+    .ey,
+    .tag,
+    time {
+      font: 11px/1.5 var(--mono);
+      letter-spacing: 0.055em;
+    }
+    .mini,
+    .ey,
+    time,
+    .muted {
+      color: var(--dim);
+    }
+    .ey {
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin: 0 0 25px;
+      gap: 15px;
+    }
+    .hero h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(40px, 5vw, 72px);
+      line-height: 1.03;
+      letter-spacing: -0.045em;
+      margin: 8px 0;
+    }
+    .seat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .tag {
+      display: inline-block;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 4px 8px;
+      color: var(--mint);
+    }
+    .grid,
+    .lower {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr);
+      gap: 15px;
+    }
+    .panel {
+      min-width: 0;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+    .head,
+    .foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+    }
+    .head {
+      border-bottom: 1px solid var(--line);
+    }
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+    h2 {
+      font-weight: 550;
+      letter-spacing: -0.025em;
+      font-size: 19px;
+    }
+    h3 {
+      font-size: 15px;
+    }
+    .map {
+      position: relative;
+      min-height: 340px;
+      background: #101d20;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 355px;
+      cursor: crosshair;
+    }
+    .legend {
+      display: flex;
+      gap: 13px;
+      align-items: center;
+      color: var(--dim);
+      font: 11px var(--mono);
+    }
+    .dot,
+    .diamond {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 4px;
+      vertical-align: middle;
+      background: var(--mint);
+      border-radius: 50%;
+    }
+    .diamond {
+      border-radius: 1px;
+      transform: rotate(45deg);
+      background: var(--amber);
+    }
+    .foot {
+      border-top: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .foot select {
+      max-width: 100%;
+      width: auto;
+    }
+    .inside {
+      padding: 17px 20px;
+    }
+    .inside h2 {
+      margin: 6px 0;
+      font-size: 26px;
+      line-height: 1.2;
+    }
+    .inside p {
+      margin: 8px 0;
+      color: var(--dim);
+    }
+    .bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 12px 0;
+    }
+    .lower {
+      grid-template-columns: minmax(0, 1.15fr) minmax(260px, 1fr);
+      margin-top: 15px;
+    }
+    .stream {
+      padding: 0 18px;
+      max-height: 430px;
+      overflow: auto;
+    }
+    .item {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .item:last-child {
+      border-bottom: none;
+    }
+    .item p {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      margin: 5px 0;
+    }
+    .item .reply {
+      border-left: 2px solid var(--mint);
+      margin: 10px 0 0;
+      padding-left: 12px;
+    }
+    .item time {
+      float: right;
+    }
+    .poem {
+      border-left: 2px solid var(--amber);
+      padding-left: 12px;
+      color: #ffddb0;
+      font:
+        italic 17px/1.6 Georgia,
+        serif;
+      margin: 12px 0;
+    }
+    .poem small {
+      color: var(--dim);
+      font: 11px var(--mono);
+    }
+    button,
+    select,
+    input,
+    textarea {
+      font: inherit;
+    }
+    button,
+    select {
+      background: #203137;
+      border: 1px solid #4b6064;
+      color: var(--ink);
+      padding: 8px 11px;
+      border-radius: 4px;
+    }
+    button {
+      cursor: pointer;
+      line-height: 1.2;
+    }
+    button:hover {
+      border-color: var(--mint);
+    }
+    button:disabled {
+      opacity: 0.46;
+      cursor: default;
+    }
+    button.strong {
+      background: var(--mint);
+      border-color: var(--mint);
+      color: #102725;
+      font-weight: 650;
+    }
+    button:focus-visible,
+    select:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 2px;
+    }
+    input,
+    textarea,
+    select {
+      max-width: 100%;
+    }
+    input,
+    textarea {
+      width: 100%;
+      background: #101d20;
+      color: var(--ink);
+      border: 1px solid #51676b;
+      border-radius: 4px;
+      padding: 9px;
+    }
+    textarea {
+      min-height: 78px;
+    }
+    label {
+      display: block;
+      color: var(--dim);
+      font-size: 13px;
+      margin: 9px 0;
+    }
+    label > input,
+    label > textarea,
+    label > select {
+      display: block;
+      margin-top: 4px;
+      width: 100%;
+    }
+    label.check {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    label.check input {
+      width: auto;
+    }
+    dialog {
+      background: var(--panel);
+      color: var(--ink);
+      border: 1px solid #66827f;
+      border-radius: 8px;
+      width: min(460px, 94vw);
+      padding: 22px;
+    }
+    dialog::backdrop {
+      background: #061013bb;
+    }
+    #notice {
+      color: var(--amber);
+      min-height: 1.5em;
+      margin-bottom: 8px;
+    }
+    #notice:empty {
+      display: none;
+    }
+    #modalError {
+      color: var(--amber);
+    }
+    .archive {
+      color: var(--amber);
+    }
+    footer {
+      padding: 17px 0;
+      color: var(--dim);
+      overflow-wrap: anywhere;
+    }
+    .empty {
+      padding: 16px 0;
+      color: var(--dim);
+    }
+    .head select {
+      font-size: 13px;
+    }
+    .notes {
+      font-size: 13px;
+      margin-top: 12px;
+    }
+    .notes p {
+      white-space: pre-wrap;
+    }
+    .foot .mini {
+      min-width: 75px;
+    }
+    @media (max-width: 830px) {
+      .grid,
+      .lower {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        align-items: start;
+      }
+      .seat {
+        flex-direction: column;
+        align-items: end;
+      }
+      .map {
+        min-height: 300px;
+      }
+      canvas {
+        height: 345px;
+      }
+      .lower .stream {
+        max-height: 360px;
+      }
+    }
+    @media (max-width: 450px) {
+      main {
+        padding-top: 18px;
+      }
+      .hero h1 {
+        font-size: 40px;
+      }
+      .hero {
+        gap: 8px;
+      }
+      .seat {
+        gap: 5px;
+      }
+      .legend {
+        gap: 8px;
+      }
+      .head,
+      .foot,
+      .inside {
+        padding: 12px;
+      }
+      .head h2 {
+        font-size: 17px;
+      }
+      canvas {
+        height: 330px;
+      }
+      .tag {
+        font-size: 10px;
+      }
+      .brand {
+        font-size: 11px;
+      }
+    }
+    #deskTools details {
+      border-bottom: 1px solid #415652;
+      padding: 12px 0;
+    }
+    #deskTools summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    #deskTools li,
+    #deskTools p {
+      overflow-wrap: anywhere;
+    }
+    #deskTools blockquote {
+      margin: 0.4rem 0 0.65rem 0.8rem;
+      padding-left: 0.7rem;
+      border-left: 2px solid #698a80;
+    }
+    #deskTools li {
+      margin: 0.5rem 0;
+    }
+  </style>
+  <header>
+    <div>
+      <span class="brand"><i class="mark"></i>OPEN WORLDS</span
+      ><span class="mini" id="mode">Private practice multiverse</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="ey">Wayfarer Commons</div>
+        <h1>The ADMIN cabin</h1>
+      </div>
+      <div class="seat">
+        <span class="tag" id="holder">Loading seat</span
+        ><button id="seat">Take seat</button>
+      </div>
+    </section>
+    <div id="notice" role="status"></div>
+    <div class="grid">
+      <section class="panel">
+        <div class="head">
+          <h2>World chart</h2>
+          <div class="legend">
+            <span><i class="dot"></i>Source</span
+            ><span><i class="diamond"></i>Playable</span>
+          </div>
+        </div>
+        <div class="map">
+          <canvas
+            id="chart"
+            aria-label="Worlds, branches and learning routes. Choose any world using the selector below."
+          ></canvas>
+        </div>
+        <div class="foot">
+          <span id="count" class="mini"></span
+          ><label style="margin: 0"
+            ><span class="ey">Locate </span
+            ><select
+              id="world"
+              aria-label="Locate world"
+              style="display: inline; width: auto"
+            ></select
+          ></label>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="head">
+          <h2>World controls</h2>
+          <span id="rule" class="tag"></span>
+        </div>
+        <div class="inside">
+          <div id="source" class="ey"></div>
+          <h2 id="title"></h2>
+          <p id="exhibit"></p>
+          <div id="poem"></div>
+          <ol id="cueList" aria-label="Cue score"></ol>
+          <div class="bar" id="controls"></div>
+          <div class="notes" id="mail"></div>
+        </div>
+      </section>
+    </div>
+    <section id="deskTools" class="panel" style="margin-top: 1rem">
+      <div class="head">
+        <h2>Standing desk</h2>
+        <span class="mini" id="deskCounts"></span>
+      </div>
+      <div class="inside">
+        <div id="residentCouncil"></div>
+        <details>
+          <summary>World templates</summary>
+          <div class="bar">
+            <label>Starting world<select id="template"></select></label>
+            <button id="found">Found world</button>
+          </div>
+          <p id="templatePurpose"></p>
+        </details>
+        <details open id="roomBoard">
+          <summary>Room noticeboard</summary>
+          <div id="boardEntries"></div>
+          <div class="bar"><button id="boardVisit">Enter room</button><button id="boardPin">Leave a note</button></div>
+        </details>
+        <details open>
+          <summary>Routes and room library</summary>
+          <div id="routes"></div>
+          <div id="roomShelf"></div>
+          <div id="visitors"></div><div id="tableTalk"></div>
+          <div class="bar">
+            <button id="connect">Connect worlds</button
+            ><button id="share">Send a lesson</button>
+          </div>
+        </details>
+        <details open>
+          <summary>Office archive</summary>
+          <label
+            >Search lessons<input
+              id="searchLessons"
+              type="search"
+              placeholder="Title, words, author or citation"
+          /></label>
+          <div id="officeShelf"></div>
+          <div class="bar">
+            <button id="recordLesson">File a lesson</button>
+          </div>
+        </details>
+        <details open>
+          <summary>Incoming desk</summary>
+          <div id="incomingDesk"></div>
+          <button id="fileReport">File a room report</button>
+        </details>
+      </div>
+    </section>
+    <section id="handoff" class="panel" style="margin-top: 1rem" hidden>
+      <div class="head">
+        <h2>For the next pilot</h2>
+        <span class="mini" id="handoffAt"></span>
+      </div>
+      <div class="inside" id="handoffBody"></div>
+    </section>
+    <div class="lower">
+      <section class="panel">
+        <div class="head">
+          <h2>Resident radio</h2>
+          <span id="radioStatus" class="mini"></span>
+        </div>
+        <div id="radio" class="stream"></div>
+      </section>
+      <section class="panel">
+        <div class="head">
+          <h2>Shift log</h2>
+          <span id="revision" class="mini"></span>
+        </div>
+        <div id="ledger" class="stream"></div>
+      </section>
+    </div>
+    <footer class="mini" id="footer"></footer>
+  </main>
+  <dialog id="dialog">
+    <form id="form">
+      <h2 id="dialogTitle"></h2>
+      <div id="fields"></div>
+      <p id="modalError" role="alert"></p>
+      <div class="bar">
+        <button class="strong" id="submit">Send</button
+        ><button type="button" id="cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+  <script id="record" type="application/json">
+    null
+  </script>
+  <script>
+    function localDesk() {
+      try {
+        return sessionStorage.getItem("cabin-desk") || "";
+      } catch {
+        return "";
+      }
+    }
+    const $ = (id) => document.getElementById(id),
+      token =
+        new URLSearchParams(location.hash.slice(1)).get("desk") || localDesk(),
+      record = JSON.parse($("record").textContent);
+    if (!record && location.hash && token) {
+      sessionStorage.setItem("cabin-desk", token);
+      history.replaceState(null, "", location.pathname);
+    }
+    const esc = (s) =>
+      String(s ?? "").replace(
+        /[&<>"']/g,
+        (c) =>
+          ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;",
+          })[c],
+      );
+    let state,
+      selected,
+      points = [],
+      activeOp,
+      baseRev,
+      request,
+      formWorld;
+    const shortNames = {
+      poetry: "Poetry",
+      garden: "Garden",
+      shadow: "Foundry",
+      post: "Post",
+      foley: "Foley",
+      charge: "Charge",
+    };
+    const headers = {
+      "Content-Type": "application/json",
+      "X-Cabin-Desk": token,
+    };
+    async function refresh() {
+      if (record) {
+        state = record;
+      } else {
+        const res = await fetch("/state", { headers });
+        if (!res.ok)
+          throw Error(
+            res.status === 403
+              ? "Open the private desk link from the cabin’s desk command."
+              : "The cabin is unavailable.",
+          );
+        const next = await res.json();
+        if (state && state.rev > next.rev) return;
+        if (
+          state?.rev === next.rev &&
+          state.radioConfigured === next.radioConfigured
+        )
+          return;
+        state = next;
+      }
+      if (!state.worlds[selected])
+        selected =
+          state.radio
+            .slice()
+            .reverse()
+            .find(
+              (m) => state.worlds[m.world] && movable(state.worlds[m.world]),
+            )?.world || "poetry";
+      render();
+    }
+    const movable = (w) => Boolean(w.parent || w.template);
+    function shelf() {
+      const q = $("searchLessons").value.toLowerCase();
+      const notes = state.lessons.filter((n) =>
+        [n.title, n.text, n.actor, n.status, ...n.refs]
+          .join(" ")
+          .toLowerCase()
+          .includes(q),
+      );
+      $("officeShelf").innerHTML =
+        notes
+          .map((n) => {
+            const citations = n.refs
+              .map((ref) => {
+                const [ed, id] = ref.split("#");
+                const rec = (
+                  ed === "desk" ? state.log : state.editions[ed]?.events
+                )?.[Number(id) - 1];
+                if (!rec) return "";
+                const label =
+                  ed === "desk" ? "Standing desk" : state.editions[ed].title;
+                return (
+                  "<li>" +
+                  esc(label) +
+                  " · " +
+                  esc(ref) +
+                  " · " +
+                  esc(rec.actor) +
+                  " · " +
+                  esc(rec.op) +
+                  "<blockquote>" +
+                  esc(
+                    rec.text || rec.choice || rec.note || rec.title || rec.op,
+                  ) +
+                  "</blockquote></li>"
+                );
+              })
+              .join("");
+            return (
+              '<article class="item"><small>#' +
+              n.id +
+              " · " +
+              esc(n.status) +
+              " · " +
+              esc(n.actor) +
+              " · " +
+              esc(state.worlds[n.world].title) +
+              "</small><h3>" +
+              esc(n.title) +
+              "</h3><p>" +
+              esc(n.text) +
+              "</p><details><summary>Evidence (" +
+              n.refs.length +
+              ")</summary><ul>" +
+              citations +
+              "</ul></details></article>"
+            );
+          })
+          .join("") || "<p>No matching lessons.</p>";
+    }
+    function desk(mine) {
+      $("deskTools").hidden = !state.catalog;
+      if (!state.catalog) return;
+      const council=state.council;
+      if ($("residentCouncil") && council) {
+        const round=council.rounds.at(-1);
+        $("residentCouncil").textContent="Resident council · "+council.phase+" · "+round.received+" of "+council.voters.length+" ballots"+
+          (round.winner?" · "+round.winner+" · "+round.actions.length+" of "+council.term+" turns":"")+
+          (round.tally?" · "+Object.entries(round.tally).map(([name,count])=>name+" "+count).join(", "):"");
+      }
+      const opts = Object.entries(state.catalog),
+        last = $("template").value;
+      $("template").innerHTML = opts
+        .map(
+          ([id, t]) =>
+            '<option value="' +
+            esc(id) +
+            '">' +
+            esc(t.title) +
+            " · " +
+            esc(id) +
+            "</option>",
+        )
+        .join("");
+      if (state.catalog[last]) $("template").value = last;
+      $("template").onchange = () =>
+        ($("templatePurpose").textContent =
+          state.catalog[$("template").value].purpose);
+      $("template").onchange();
+      const outgoing = state.routes.filter((r) => r.world === selected);
+      const incoming = state.routes.filter((r) => r.to === selected);
+      const links = (rr, out) =>
+        rr
+          .map((r) => {
+            const id = out ? r.to : r.world;
+            return (
+              '<p><button data-location="' +
+              esc(id) +
+              '">' +
+              (out ? "To " : "From ") +
+              esc(state.worlds[id].title) +
+              "</button> " +
+              esc(r.purpose) +
+              "</p>"
+            );
+          })
+          .join("");
+      $("routes").innerHTML =
+        links(outgoing, true) + links(incoming, false) ||
+        "<p>No routes for this world.</p>";
+      $("routes")
+        .querySelectorAll("[data-location]")
+        .forEach(
+          (b) =>
+            (b.onclick = () => {
+              selected = b.dataset.location;
+              render();
+            }),
+        );
+      const visitors=Object.entries(state.presence || {}).filter(([,id])=>id===selected).map(([name])=>name);
+      $("visitors").textContent=visitors.length?"At the table · "+visitors.join(", "):"";
+      $("tableTalk").innerHTML=(state.conversation||[]).filter(m=>m.world===selected).slice(-8)
+        .map(m=>"<p><small>"+esc(m.speaker)+" · #"+m.id+"</small><br>"+esc(m.text)+"</p>").join("");
+      const board = state.noticeboards?.[selected] || [];
+      const here = state.presence?.[state.actor] === selected;
+      $("roomBoard").hidden = !movable(state.worlds[selected]);
+      $("boardVisit").hidden = !!record || here;
+      $("boardPin").hidden = !!record || !here;
+      $("boardVisit").onclick = () => form("visit");
+      $("boardPin").onclick = () => form("pin");
+      $("boardEntries").innerHTML = board.map(n => {
+        const reply = n.reply_to ? " · reply to #" + n.reply_to : "";
+        const via = n.carrier ? " · carried by " + esc(n.carrier) + " from " + esc(state.worlds[n.from_room].title) : "";
+        return "<p><small>#" + n.id + " · " + esc(n.author) + reply + via + "</small><br>" + esc(n.text) + "</p>";
+      }).join("") || "<p>No notes yet.</p>";
+      const held = availableLessons(selected);
+      $("roomShelf").innerHTML = held.length
+        ? "<ul>" +
+          held
+            .map((n) => {
+              const delivery = state.deliveries.find(
+                (d) => d.to === selected && d.lesson === n.id,
+              );
+              const origin = delivery
+                ? "From " +
+                  state.worlds[delivery.world].title +
+                  " · delivery #" +
+                  delivery.id
+                : "Filed here";
+              return (
+                "<li>#" +
+                n.id +
+                " · " +
+                esc(n.title) +
+                "<br><small>" +
+                esc(origin) +
+                " · " +
+                esc(n.actor) +
+                "</small><p>" +
+                esc(n.text) +
+                "</p></li>"
+              );
+            })
+            .join("") +
+          "</ul>"
+        : "<p>This room holds no lessons yet.</p>";
+      const cited = new Set(state.lessons.flatMap((n) => n.refs));
+      const incomingReports = state.reports.filter(
+        (r) => !cited.has("desk#" + r.id),
+      );
+      const written = state.radio.filter(
+        (m) => m.status === "awaiting ADMIN" && !m.ring,
+      );
+      $("incomingDesk").innerHTML =
+        [
+          ...incomingReports.map((r) => [
+            r.id,
+            r.actor,
+            r.world,
+            r.text,
+            "room report",
+          ]),
+          ...written.map((m) => [
+            m.id,
+            m.speaker,
+            m.world,
+            m.text,
+            "written signal",
+          ]),
+        ]
+          .sort((a, b) => a[0] - b[0])
+          .map(
+            ([id, who, world, txt, kind]) =>
+              "<p><small>" +
+              esc(kind) +
+              " · desk#" +
+              id +
+              " · " +
+              esc(who) +
+              " · " +
+              esc(state.worlds[world].title) +
+              "</small><br>" +
+              esc(txt) +
+              "</p>",
+          )
+          .join("") ||
+        "<p>No unreviewed reports or unanswered written signals.</p>";
+      $("deskCounts").textContent =
+        opts.length +
+        " templates · " +
+        state.routes.length +
+        " routes · " +
+        state.lessons.length +
+        " lessons";
+      shelf();
+      for (const [id, op] of [
+        ["found", "create"],
+        ["connect", "connect"],
+        ["share", "share"],
+        ["recordLesson", "record"],
+        ["fileReport", "report"],
+      ]) {
+        const b = $(id);
+        b.hidden = !!record;
+        b.disabled =
+          (!mine && op !== "report") ||
+          (op === "share" && (!outgoing.length || !held.length));
+        b.onclick = () => form(op);
+      }
+    }
+    function availableLessons(wid) {
+      const ids = new Set(
+        state.deliveries.filter((d) => d.to === wid).map((d) => d.lesson),
+      );
+      return state.lessons.filter((n) => n.world === wid || ids.has(n.id));
+    }
+    $("searchLessons").oninput = () => shelf();
+    function render() {
+      const w = state.worlds[selected],
+        mine = !record && state.holder === state.actor;
+      $("mode").textContent = record
+        ? "Private shift record"
+        : "Private practice multiverse";
+      const handoff = state.handoff;
+      $("handoff").hidden = !handoff;
+      if (handoff) {
+        $("handoffAt").textContent = handoff.pilot + " · entry " + handoff.seq;
+        const message = handoff.priority;
+        const subject = message
+          ? "<h3>" +
+            esc(state.worlds[message.world].title) +
+            " · signal " +
+            message.id +
+            "</h3><blockquote>" +
+            esc(message.text) +
+            " <small>— " +
+            esc(message.speaker) +
+            "</small></blockquote>"
+          : "<h3>Inbox clear at handoff</h3>";
+        const activity = Object.entries(handoff.operations)
+          .map(([op, count]) => esc(op) + " × " + count)
+          .join(" · ");
+        $("handoffBody").innerHTML =
+          subject +
+          "<p>" +
+          esc(handoff.reason) +
+          "</p><small>" +
+          (activity ? activity + " · " : "") +
+          handoff.open_ids.length +
+          " open at handoff</small>";
+      }
+      $("holder").textContent = state.holder
+        ? "On duty · " + state.holder
+        : state.council ? (state.council.phase==="voting" ? "Awaiting unanimous consent" : "Waiting for "+state.council.owner) : "Seat available";
+      $("seat").hidden = !!record;
+      $("seat").disabled = (!!state.holder && !mine) || (!!state.council && state.council.owner !== state.actor && !mine);
+      $("seat").textContent = mine ? "Leave shift" : "Take seat";
+      $("world").innerHTML = Object.entries(state.worlds)
+        .map(
+          ([k, n]) =>
+            '<option value="' + esc(k) + '">' + esc(n.title) + "</option>",
+        )
+        .join("");
+      $("world").value = selected;
+      const entries = Object.values(state.worlds);
+      $("count").textContent =
+        entries.filter((n) => !movable(n)).length +
+        " sources / " +
+        entries.filter((n) => movable(n)).length +
+        " playable worlds";
+      $("rule").textContent = w.rule + " turns";
+      $("source").textContent = w.parent
+        ? "Trial of " + state.worlds[w.parent].title
+        : w.template
+          ? "Founded from " + w.template
+          : "Source world";
+      $("title").textContent = w.title;
+      $("exhibit").textContent = w.exhibit + (w.paused ? " · Paused" : "");
+      const verse = w.lines.length ? w.lines : w.poem;
+      $("poem").innerHTML = verse.length
+        ? '<div class="poem">' +
+          verse
+            .map(([a, l]) => esc(l) + " <small>" + esc(a) + "</small>")
+            .join("<br>") +
+          "</div>"
+        : "";
+      $("cueList").hidden = !w.score;
+      $("cueList").innerHTML = (w.score || [])
+        .map(
+          (cue) =>
+            "<li>" +
+            (cue
+              ? esc(cue.action) + " · " + esc(cue.actor)
+              : "Awaiting a participant") +
+            "</li>",
+        )
+        .join("");
+      let buttons = [
+        ["fork", "Open trial"],
+        ["ask", "Call Hermes"],
+        ["relay", "Send field note"],
+      ];
+      if (movable(w))
+        buttons.unshift(
+          ["turn", "Take a turn"],
+          [w.paused ? "resume" : "pause", w.paused ? "Resume" : "Pause"],
+        );
+      $("controls").replaceChildren();
+      if (!record)
+        for (const [op, label] of buttons) {
+          let b = document.createElement("button");
+          b.textContent = label;
+          b.className = op === "fork" ? "strong" : "";
+          b.disabled = !mine || (op === "turn" && w.paused);
+          b.onclick = () => form(op);
+          $("controls").append(b);
+        }
+      let notes = state.mail.filter(
+        (m) => m.to === selected || m.source === selected,
+      );
+      $("mail").innerHTML = notes
+        .map(
+          (m) =>
+            '<div class="item"><span class="ey">' +
+            esc(state.worlds[m.source].title) +
+            " → " +
+            esc(state.worlds[m.to].title) +
+            "</span><p>" +
+            esc(m.text) +
+            "</p></div>",
+        )
+        .join("");
+      $("radioStatus").textContent = record
+        ? "Recorded transmissions"
+        : state.radioConfigured
+          ? "Hermes adapter configured"
+          : "Hermes offline";
+      const openCount = state.radio.filter(
+        (m) => m.status === "awaiting ADMIN",
+      ).length;
+      if (openCount)
+        $("radioStatus").textContent += " · " + openCount + " unanswered";
+      $("radio").innerHTML =
+        state.radio
+          .slice()
+          .reverse()
+          .map(
+            (m) =>
+              '<article class="item"><span class="ey">' +
+              esc(m.speaker) +
+              (m.recipient ? " → " + esc(m.recipient) : "") +
+              (m.ring ? " · intercom" : "") +
+              " · " +
+              esc(m.status) +
+              "</span><p>" +
+              esc(m.text) +
+              "</p>" +
+              (m.answer
+                ? '<div class="reply"><span class="ey">' +
+                  esc(m.responder) +
+                  "</span><p>" +
+                  esc(m.answer) +
+                  '</p><small class="muted">' +
+                  esc(m.contribution || "") +
+                  "</small></div>"
+                : "") +
+              (mine && m.status === "awaiting ADMIN"
+                ? '<button data-signal="' +
+                  m.id +
+                  '">Reply to resident</button>'
+                : "") +
+              "</article>",
+          )
+          .join("") || '<p class="empty">No transmissions yet.</p>';
+      $("radio")
+        .querySelectorAll("[data-signal]")
+        .forEach((b) => {
+          b.onclick = () => form("answer", Number(b.dataset.signal));
+        });
+      $("ledger").innerHTML =
+        state.log
+          .slice()
+          .reverse()
+          .map(
+            (e) =>
+              '<div class="item"><time>' +
+              esc(e.at.slice(11, 19)) +
+              ' UTC</time><span class="ey">' +
+              esc(e.actor) +
+              " / " +
+              e.seq +
+              "</span><p>" +
+              esc(e.note) +
+              "</p></div>",
+          )
+          .join("") || '<p class="empty">The first shift is open.</p>';
+      $("revision").textContent = state.rev + " entries";
+      $("footer").textContent =
+        (record ? "Recorded ledger head · " : "Verified ledger head · ") +
+        state.head.slice(0, 20);
+      desk(mine);
+      draw();
+    }
+    function draw() {
+      if (!state) return;
+      const el = $("chart"),
+        dpr = window.devicePixelRatio || 1,
+        width = el.clientWidth,
+        height = el.clientHeight;
+      el.width = width * dpr;
+      el.height = height * dpr;
+      const c = el.getContext("2d");
+      c.scale(dpr, dpr);
+      c.clearRect(0, 0, width, height);
+      const cx = width * 0.44,
+        cy = height * 0.5,
+        rx = width * 0.31,
+        ry = height * 0.345;
+      c.lineWidth = 0.7;
+      for (let x = 14; x < width; x += 20)
+        for (let y = 14; y < height; y += 20) {
+          c.fillStyle = "#385052";
+          c.fillRect(x, y, 1, 1);
+        }
+      for (const r of [0.48, 0.73, 1, 1.24]) {
+        c.strokeStyle = r === 1 ? "#466863" : "#29403e";
+        c.beginPath();
+        c.ellipse(cx, cy, rx * r, ry * r, 0, 0, Math.PI * 2);
+        c.stroke();
+      }
+      c.strokeStyle = "#304744";
+      c.setLineDash([3, 6]);
+      for (const [x, y] of [
+        [rx * 1.37, 0],
+        [0, ry * 1.35],
+      ]) {
+        c.beginPath();
+        c.moveTo(cx - x, cy - y);
+        c.lineTo(cx + x, cy + y);
+        c.stroke();
+      }
+      c.setLineDash([]);
+      const keys = Object.keys(state.worlds),
+        sources = keys.filter((k) => !state.worlds[k].parent),
+        allTrials = keys.filter((k) => state.worlds[k].parent);
+      let trials = allTrials;
+      if (allTrials.length > 8) {
+        const family = new Set();
+        let k = selected;
+        while (state.worlds[k]?.parent) {
+          family.add(k);
+          k = state.worlds[k].parent;
+        }
+        trials = allTrials.filter((k) => family.has(k));
+      }
+      points = sources.map((k, i) => {
+        const a = (i * Math.PI * 2) / sources.length;
+        return { k, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+      });
+      trials.forEach((k, i) => {
+        const par = points.find((p) => p.k === state.worlds[k].parent);
+        let x = width * (0.86 - (Math.floor(i / 8) % 3) * 0.085),
+          y = (((i % 8) + 1) * height) / (Math.min(8, trials.length) + 1);
+        c.strokeStyle = "#8d775c";
+        c.beginPath();
+        c.moveTo(par.x, par.y);
+        c.bezierCurveTo(par.x + 30, par.y, x - 30, y, x, y);
+        c.stroke();
+        points.push({ k, x, y });
+      });
+      for (const r of state.routes || []) {
+        const a = points.find((p) => p.k === r.world),
+          b = points.find((p) => p.k === r.to);
+        if (!a || !b) continue;
+        c.strokeStyle =
+          a.k === selected || b.k === selected ? "#e3b77d" : "#657e76";
+        c.setLineDash([4, 4]);
+        c.beginPath();
+        c.moveTo(a.x, a.y);
+        c.lineTo(b.x, b.y);
+        c.stroke();
+        c.setLineDash([]);
+      }
+      for (const p of points) {
+        const trial = movable(state.worlds[p.k]),
+          active = selected === p.k,
+          color = trial ? "#f5bf77" : "#9ae0cd";
+        if (active) {
+          c.strokeStyle = color;
+          c.lineWidth = 1;
+          c.beginPath();
+          c.arc(p.x, p.y, 12, 0, Math.PI * 2);
+          c.stroke();
+        }
+        c.fillStyle = color;
+        c.beginPath();
+        if (trial) {
+          c.moveTo(p.x, p.y - 5);
+          c.lineTo(p.x + 5, p.y);
+          c.lineTo(p.x, p.y + 5);
+          c.lineTo(p.x - 5, p.y);
+          c.closePath();
+        } else {
+          c.arc(p.x, p.y, 4, 0, Math.PI * 2);
+        }
+        c.fill();
+        c.font = (width < 480 ? "10" : "11") + "px monospace";
+        c.textAlign = "center";
+        let name = shortNames[p.k] || state.worlds[p.k].title;
+        if (name.length > (width < 480 ? 15 : 23))
+          name = name.slice(0, width < 480 ? 14 : 22) + "…";
+        let tx = Math.max(
+          c.measureText(name).width / 2 + 3,
+          Math.min(width - c.measureText(name).width / 2 - 3, p.x),
+        );
+        let ty = p.y + (active ? 26 : 19);
+        c.strokeStyle = "#101d20";
+        c.lineWidth = 4;
+        c.strokeText(name, tx, ty);
+        c.fillStyle = active ? "#fff1d9" : "#b1c7bf";
+        c.fillText(name, tx, ty);
+        c.lineWidth = 0.7;
+      }
+    }
+    $("chart").onclick = (e) => {
+      let r = $("chart").getBoundingClientRect(),
+        p = points
+          .map((p) => ({
+            ...p,
+            d: Math.hypot(p.x - e.clientX + r.left, p.y - e.clientY + r.top),
+          }))
+          .sort((a, b) => a.d - b.d)[0];
+      if (p && p.d < 29) {
+        selected = p.k;
+        render();
+      }
+    };
+    $("world").onchange = (e) => {
+      selected = e.target.value;
+      render();
+    };
+    new ResizeObserver(draw).observe($("chart"));
+    const textField = (label, key, max = 900) =>
+      "<label>" +
+      label +
+      '<textarea required name="' +
+      key +
+      '" maxlength="' +
+      max +
+      '"></textarea></label>';
+    function form(op, signal) {
+      activeOp = op;
+      formWorld = selected;
+      baseRev = state.rev;
+      request = crypto.randomUUID();
+      const w = state.worlds[selected],
+        f = $("fields");
+      let html = "";
+      const names = {
+        visit: "Enter room",
+        pin: "Leave a note",
+        create: "Found world",
+        connect: "Connect worlds",
+        share: "Send a lesson",
+        record: "File a lesson",
+        report: "File a room report",
+        fork: "Open a trial",
+        ask: "Call Hermes",
+        answer: "Reply to resident",
+        relay: "Send a field note",
+        turn: "Take a turn",
+        pause: "Pause this trial",
+        resume: "Resume this trial",
+        leave: "Leave a shift note",
+        take: "Take the ADMIN seat",
+      };
+      if (op === "visit") {
+        const from = state.presence?.[state.actor];
+        const residentNotes = state.noticeboards?.[from] || [];
+        const posted = new Set((state.noticeboards?.[selected] || []).map(n => n.origin));
+        const copies = residentNotes.filter(n => !posted.has(n.origin));
+        html = "<p>" + esc(w.title) + "</p>";
+        if (copies.length) html += '<label>Bring a note<select name="carry"><option value="">Travel without a note</option>' +
+          copies.map(n => '<option value="' + n.id + '">#' + n.id + " · " + esc(n.author) + " · " + esc(n.text) + "</option>").join("") + "</select></label>";
+      }
+      if (op === "pin") {
+        const board = state.noticeboards?.[selected] || [];
+        html = textField("Your message for visitors", "text", 240);
+        if (board.length) html += '<label>Reply to<select name="reply_to"><option value="">Start a new note</option>' +
+          board.map(n => '<option value="' + n.id + '">#' + n.id + " · " + esc(n.author) + " · " + esc(n.text) + "</option>").join("") + "</select></label>";
+      }
+      if (op === "create") {
+        const id = $("template").value,
+          t = state.catalog[id];
+        html =
+          '<input type="hidden" name="template" value="' +
+          esc(id) +
+          '"><p>' +
+          esc(t.purpose) +
+          '</p><label>World name<input required name="title" maxlength="54"></label><label>Turn rule<select name="rule">' +
+          ["open", "relay"]
+            .map(
+              (v) =>
+                "<option " +
+                (v === t.rule ? "selected" : "") +
+                ">" +
+                v +
+                "</option>",
+            )
+            .join("") +
+          "</select></label>";
+      }
+      if (op === "connect" || op === "share") {
+        const dest = Object.entries(state.worlds).filter(
+          ([id]) =>
+            id !== selected &&
+            (op === "connect"
+              ? !state.routes.some((r) => r.world === selected && r.to === id)
+              : state.routes.some((r) => r.world === selected && r.to === id)),
+        );
+        html =
+          '<label>Destination<select required name="to">' +
+          dest
+            .map(
+              ([id, x]) =>
+                '<option value="' + esc(id) + '">' + esc(x.title) + "</option>",
+            )
+            .join("") +
+          "</select></label>" +
+          (op === "connect"
+            ? textField(
+                "What can these worlds learn from each other?",
+                "text",
+                300,
+              )
+            : '<label>Lesson<select required name="lesson"></select></label>');
+      }
+      if (op === "record") {
+        html =
+          '<label>Title<input required name="title" maxlength="100"></label><label>Type<select name="status"><option>observation</option><option>proposal</option><option>question</option></select></label>' +
+          textField("Lesson", "text", 1600) +
+          '<label>Evidence entries, separated by commas<input required name="refs" placeholder="desk#20, qwen#42"></label>';
+      }
+      if (op === "report")
+        html = textField("What did you observe in this world?", "text", 1600);
+      if (op === "fork")
+        html =
+          '<label>Trial name<input required name="title" maxlength="54"></label><label>Turn rule<select name="rule"><option value="open">Open · consecutive turns allowed</option><option value="relay">Relay · alternate participants</option></select></label>';
+      if (op === "turn")
+        html =
+          '<label>Available action<select name="choice">' +
+          w.menu.map((s) => "<option>" + esc(s) + "</option>").join("") +
+          "</select></label>" +
+          (w.kind === "poetry" ? textField("Poem line", "text", 240) : "");
+      if (op === "ask")
+        html =
+          textField("Message to Hermes", "text", 1600) +
+          (movable(w) && w.kind === "poetry" && !w.paused
+            ? '<label class="check"><input type="checkbox" name="invite"> Invite a line into this trial</label>'
+            : "");
+      if (op === "relay")
+        html =
+          '<label>Destination<select name="to">' +
+          Object.entries(state.worlds)
+            .filter(([k]) => k !== selected)
+            .map(
+              ([k, n]) =>
+                '<option value="' + esc(k) + '">' + esc(n.title) + "</option>",
+            )
+            .join("") +
+          "</select></label>" +
+          textField("Observation", "text", 1000);
+      if (op === "answer")
+        html =
+          '<input type="hidden" name="signal" value="' +
+          signal +
+          '">' +
+          textField("Reply", "text", 1600);
+      if (op === "leave") {
+        const pending = state.radio.filter(
+          (m) => m.status === "awaiting ADMIN",
+        );
+        html =
+          (pending.length
+            ? '<label>Which resident should the next pilot hear first?<select name="priority" required><option value="">Choose a signal</option>' +
+              pending
+                .map(
+                  (m) =>
+                    '<option value="' +
+                    m.id +
+                    '">#' +
+                    m.id +
+                    " · " +
+                    esc(m.speaker) +
+                    " · " +
+                    esc(m.text) +
+                    "</option>",
+                )
+                .join("") +
+              "</select></label>"
+            : "<p>No unanswered resident signals.</p>") +
+          textField(pending.length ? "Why this one?" : "Shift note", "text");
+      }
+      $("dialogTitle").textContent = names[op];
+      f.innerHTML = html;
+      if (op === "share") {
+        const change = () => {
+          const seen = new Set(
+            availableLessons(f.querySelector("[name=to]").value).map(
+              (n) => n.id,
+            ),
+          );
+          f.querySelector("[name=lesson]").innerHTML = availableLessons(
+            selected,
+          )
+            .filter((n) => !seen.has(n.id))
+            .map(
+              (n) =>
+                '<option value="' +
+                n.id +
+                '">#' +
+                n.id +
+                " · " +
+                esc(n.title) +
+                "</option>",
+            )
+            .join("");
+        };
+        f.querySelector("[name=to]").onchange = change;
+        change();
+      }
+      $("modalError").textContent = "";
+      $("submit").textContent = names[op];
+      $("dialog").showModal();
+    }
+    $("seat").onclick = () =>
+      form(state.holder === state.actor ? "leave" : "take");
+    $("cancel").onclick = () => $("dialog").close();
+    $("form").onsubmit = async (e) => {
+      e.preventDefault();
+      const b = $("submit");
+      b.disabled = true;
+      try {
+        let command = Object.fromEntries(new FormData(e.target));
+        Object.assign(command, { op: activeOp, world: formWorld });
+        for (const key of ["reply_to", "carry"]) {
+          if (command[key]) command[key] = Number(command[key]);
+          else delete command[key];
+        }
+        if (activeOp === "create") delete command.world;
+        if (activeOp === "record")
+          command.refs = command.refs.split(",").map((v) => v.trim());
+        if (activeOp === "share") command.lesson = Number(command.lesson);
+        if (activeOp === "leave")
+          command.priority = command.priority ? Number(command.priority) : null;
+        if (activeOp === "answer") command.signal = Number(command.signal);
+        if (activeOp === "ask") command.invite = command.invite === "on";
+        const res = await fetch("/commands", {
+          method: "POST",
+          headers,
+          body: JSON.stringify({ command, id: request, revision: baseRev }),
+        });
+        const result = await res.json();
+        if (!res.ok) {
+          if (state.rev !== baseRev || result.error.includes("chart changed")) {
+            await refresh();
+            baseRev = state.rev;
+            request = crypto.randomUUID();
+          }
+          throw Error(result.error);
+        }
+        if (activeOp === "create") selected = "world-" + result.seq;
+        if (activeOp === "fork") selected = "trial-" + result.seq;
+        await refresh();
+        render();
+        $("dialog").close();
+        $("notice").textContent = result.note;
+      } catch (err) {
+        $("modalError").textContent = err.message;
+      } finally {
+        b.disabled = false;
+      }
+    };
+    refresh().catch((e) => ($("notice").textContent = e.message));
+    if (!record)
+      setInterval(
+        () => refresh().catch((e) => ($("notice").textContent = e.message)),
+        4000,
+      );
+  </script>
+</html>

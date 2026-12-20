@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "source_name": "Wayfarer-Runtime",
+  "hosted_site_version": 79,
+  "git_commit": "b52df02f87ffb42d9ca84b15e22090d98b1ad819",
+  "git_tree": "9415847380e916a2e978e634218a733314b7abc0",
+  "complete_track_count": 611,
+  "complete_track_bytes": 27926229,
+  "complete_archive_sha256": "c8cc0ca7a6c8775cabd93c21c253ebc4c9b85f859e5cc4a874da76ecdfb8d737",
+  "distributed_upstream_files": [
+    {
+      "path": "federation/conformance.test.mjs",
+      "sha256": "ee26cd6af5fb13b4f8c5e0275132c135e4b2e2c864e410d8834272fb41b09954"
+    },
+    {
+      "path": "federation/frame.json",
+      "sha256": "0abfba7ed68606228a00f005ba046cff565cdb0699147a8cb1a7519255e55db8"
+    },
+    {
+      "path": "federation/peer.py",
+      "sha256": "83a67a76ef9688df0baa7c5ca78f751089620a358646e32eb51242565326d9dd"
+    },
+    {
+      "path": "federation/protocol.md",
+      "sha256": "8d88dd986c049bc15ed44cd447d259e849134a0acd2bd581a9a30012bec923f6"
+    },
+    {
+      "path": "federation/protocol.mjs",
+      "sha256": "7d3f8428849783cd1a83bb51f6ae47f33282bdfaeebfc9505e40b640f4d00a5a"
+    },
+    {
+      "path": "federation/vectors.json",
+      "sha256": "cf1fd17a107fa43b3e83cf04c114806334974c88d16995e6f709ade77760d0c3"
+    },
+    {
+      "path": "homes/keys.mjs",
+      "sha256": "e85c43d8f306502a51a4fe363e2f958df3d898d51b5f7b31a6ff14be143ea887"
+    },
+    {
+      "path": "templates/catalog.json",
+      "sha256": "16ce782add7261d197dde49e99e9725e48935dc2f80252fbf23f65297fa4a6c6"
+    },
+    {
+      "path": "templates/model.mjs",
+      "sha256": "f68cc07d73e71c877c20e3ed55171840bb30fe77bb3f5b19614dfb818a687f4b"
+    },
+    {
+      "path": "templates/service.mjs",
+      "sha256": "4143d833dff3a7398f85b9b2a9edc0422d7d3460e53fd3f762f0db2696695f11"
+    }
+  ]
+}

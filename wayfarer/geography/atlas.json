@@ -1,0 +1,364 @@
+{
+  "networkId": "faces-v1/36.5007,-118.4012/r24000000",
+  "status": "elected",
+  "anchor": {
+    "id": "A",
+    "name": "Kern River high country",
+    "lat": 36.5007,
+    "lon": -118.4012
+  },
+  "bearingDegrees": 24,
+  "bearingReference": "Clockwise from true north at A toward N1 on the spherical network.",
+  "radiusMetres": 4828.032,
+  "boundaryDatum": "WGS84",
+  "reliefDataset": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s",
+  "nodes": [
+    {
+      "id": "A",
+      "lat": 36.5007,
+      "lon": -118.4012,
+      "surface": "land",
+      "neighbors": [
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N5"
+      ],
+      "relief": {
+        "centerElevationMetres": 2228,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": false
+      }
+    },
+    {
+      "id": "N1",
+      "lat": 67.34526103218977,
+      "lon": -9.221159639701114,
+      "surface": "ocean",
+      "neighbors": [
+        "A",
+        "N5",
+        "N2",
+        "F5",
+        "F1"
+      ],
+      "relief": {
+        "centerElevationMetres": -1663,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "N2",
+      "lat": 11.003142767506,
+      "lon": -53.41769216990497,
+      "surface": "ocean",
+      "neighbors": [
+        "A",
+        "N1",
+        "N3",
+        "F1",
+        "F2"
+      ],
+      "relief": {
+        "centerElevationMetres": -4826,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "N3",
+      "lat": -25.928943891067863,
+      "lon": -106.46767929724871,
+      "surface": "ocean",
+      "neighbors": [
+        "A",
+        "N2",
+        "N4",
+        "F2",
+        "F3"
+      ],
+      "relief": {
+        "centerElevationMetres": -3486,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "N4",
+      "lat": -5.363566836081011,
+      "lon": -169.47930063761737,
+      "surface": "ocean",
+      "neighbors": [
+        "A",
+        "N3",
+        "N5",
+        "F3",
+        "F4"
+      ],
+      "relief": {
+        "centerElevationMetres": -5665,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "N5",
+      "lat": 48.34083053367841,
+      "lon": 151.89979921459258,
+      "surface": "ocean",
+      "neighbors": [
+        "A",
+        "N4",
+        "N1",
+        "F4",
+        "F5"
+      ],
+      "relief": {
+        "centerElevationMetres": -3170,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "F1",
+      "lat": 5.363566836081002,
+      "lon": 10.52069936238263,
+      "surface": "land",
+      "neighbors": [
+        "P",
+        "F5",
+        "F2",
+        "N1",
+        "N2"
+      ],
+      "relief": {
+        "centerElevationMetres": 992,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": false
+      }
+    },
+    {
+      "id": "F2",
+      "lat": -48.340830533678435,
+      "lon": -28.100200785407424,
+      "surface": "ocean",
+      "neighbors": [
+        "P",
+        "F1",
+        "F3",
+        "N2",
+        "N3"
+      ],
+      "relief": {
+        "centerElevationMetres": -4662,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "F3",
+      "lat": -67.34526103218975,
+      "lon": 170.7788403602989,
+      "surface": "ocean",
+      "neighbors": [
+        "P",
+        "F2",
+        "F4",
+        "N3",
+        "N4"
+      ],
+      "relief": {
+        "centerElevationMetres": -3069,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "F4",
+      "lat": -11.003142767506024,
+      "lon": 126.58230783009503,
+      "surface": "ocean",
+      "neighbors": [
+        "P",
+        "F3",
+        "F5",
+        "N4",
+        "N5"
+      ],
+      "relief": {
+        "centerElevationMetres": -85,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    },
+    {
+      "id": "F5",
+      "lat": 25.92894389106786,
+      "lon": 73.53232070275135,
+      "surface": "land",
+      "neighbors": [
+        "P",
+        "F4",
+        "F1",
+        "N5",
+        "N1"
+      ],
+      "relief": {
+        "centerElevationMetres": 245,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": false
+      }
+    },
+    {
+      "id": "P",
+      "lat": -36.5007,
+      "lon": 61.59879999999998,
+      "surface": "ocean",
+      "neighbors": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "relief": {
+        "centerElevationMetres": -4921,
+        "sampledCells": 317,
+        "requestedCells": 317,
+        "hasMappedFloor": true
+      }
+    }
+  ],
+  "planetarySphere": {
+    "id": "planetary-sphere",
+    "locationNumber": 13,
+    "frame": "Earth-centered unit sphere, x at 0°N 0°E, y at 0°N 90°E, z north",
+    "center": "Earth’s center",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "radius": 1,
+    "partition": {
+      "id": "t1-cw",
+      "seed": "t1",
+      "quarters": [
+        {
+          "id": "Q1",
+          "nodes": [
+            "A",
+            "N1",
+            "N2"
+          ],
+          "normal": [
+            0.24449845440806725,
+            -0.6531391640536319,
+            0.716679662172291
+          ],
+          "solidAngle": 3.141592653589793
+        },
+        {
+          "id": "Q2",
+          "nodes": [
+            "N3",
+            "N4",
+            "F3"
+          ],
+          "normal": [
+            -0.6770333896492091,
+            -0.41213480810476283,
+            -0.6097300134063867
+          ],
+          "solidAngle": 3.141592653589793
+        },
+        {
+          "id": "Q3",
+          "nodes": [
+            "N5",
+            "F4",
+            "F5"
+          ],
+          "normal": [
+            -0.38441397595974836,
+            0.8237410463240218,
+            0.416745226352773
+          ],
+          "solidAngle": 3.141592653589793
+        },
+        {
+          "id": "Q4",
+          "nodes": [
+            "F1",
+            "F2",
+            "P"
+          ],
+          "normal": [
+            0.8169489112008901,
+            0.24153292583437308,
+            -0.5236948751186776
+          ],
+          "solidAngle": 3.141592653589793
+        }
+      ],
+      "vertices": [
+        [
+          -0.24449845440806725,
+          0.6531391640536319,
+          -0.716679662172291
+        ],
+        [
+          0.6770333896492091,
+          0.41213480810476283,
+          0.6097300134063867
+        ],
+        [
+          0.38441397595974836,
+          -0.8237410463240218,
+          -0.416745226352773
+        ],
+        [
+          -0.8169489112008901,
+          -0.24153292583437308,
+          0.5236948751186776
+        ]
+      ],
+      "quarterCorners": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "surfaceClassificationSource": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/"
+}
