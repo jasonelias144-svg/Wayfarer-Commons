@@ -37,17 +37,17 @@
    they kept, and what influenced their later decisions. The founder's
    order: finish the music figures (done), recap (done), "review the 72-hour
    run data in detail", then "figure out how to bring music composition into
-   the next run in much much more detail and with much more 'capacity.'"
+   the next run in much much more detail and with much more 'capacity.'" (OP-41)
 2. **Before the next long run:** give residents what they need to perceive
    the world, as the founder asked: the Worldview, and the "over a dozen
    independent information channels" the avatars were meant to have. Show
    prior contributions, discussion history and chances to respond; check the
-   menu-order effect; give residents the workbench.
+   menu-order effect; give residents the workbench. (OP-42)
 3. **Bring the School of Melopoetics into the next run**, with Melopoetics
-   (that repository's docs/RESEARCH_PLAN.md).
+   (that repository's docs/RESEARCH_PLAN.md). (OP-43)
 4. Bring in Codex's Willow Bend (stone structures that others can find and
    that persist across visits and runs) and the conservatory rooms, which are
-   not in any repository yet.
+   not in any repository yet. (OP-44)
 5. Glion keeps its copy of the N3 runner: its own Cycle 8 checks use it.
 6. New work on the Commons, the civic desk and the archipelago happens here.
    Open Worlds keeps its `wayfarer/` unchanged, as it was on 2026-12-20
@@ -104,6 +104,7 @@
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11).
 - 2026-12-20 UTC · Claude (AI): recorded the 72-hour edition's close, what it
   taught, and the next steps, from the founder's conversation with Codex
   (record 014-07).
